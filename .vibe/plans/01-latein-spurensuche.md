@@ -378,18 +378,20 @@ geprüft; eine richtige, nicht gelistete Schreibweise zählt als falsch (die Sei
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Entry, Rules learned und Tooling-Funde übernehme ich. Der Merge liegt jetzt beim Menschen. (Danach: PR #1 gemerged, main = 9e3b837, Deploy grün.)
+- [x] (skipped: Der Mensch hat PR #1 als Squash-Commit 9e3b837 auf main gemergt; Pages-Deploy laut Creator grün) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Den Katalogeintrag stelle ich.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -411,21 +413,38 @@ keywords:
 creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
 source: https://github.com/rdmueller/latein-spurensuche
 fitness: { account: false, install: false, storage: device, thirdParty: none, checked: false }
-# commit: wird nach dem Merge eingetragen
+commit: 9e3b837f73bbad0620783be14650f2c2b5ae9a43
 ```
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Checkpoints Recherche + Plan (zusammen, freigegeben), Musterseite (freigegeben), Veröffentlichen (freigegeben).
+Pull Request #1 als Squash-Commit 9e3b837 auf main gemergt (durch den Menschen), Pages-Deploy grün, App unter
+https://rdmueller.github.io/latein-spurensuche/ geprüft: 9 Seiten mit 200, 360 px ohne Überbreite, keine fehlenden
+Bilder, Selbsteinschätzung wertet aus. Katalogeintrag stellt der Creator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+2 Nachrichten nach der Freigabe des Plans:
+1. Freigabe der Musterseite mit Hinweisen für die nächsten Seiten (Wochentage belegen, Marken nur als Text, eine
+   Rechenaufgabe ohne Jahr 0).
+2. Freigabe zum Veröffentlichen mit Übernahme von Eintrag, Rules learned und Tooling-Funden.
+(Danach die Nachricht zum Merge mit dem Auftrag für diese Retrospektive.)
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Antworten zu Vorbild, Sprache, Begriffen und Suchwörtern standen nicht im Auftrag: Schwester-Apps als Vorbild, nur
+  Deutsch, „Spur/Fund/Fundbuch“, Suchwörter selbst gewählt; alle als „(guess)“ im Checkpoint gezeigt und bestätigt.
+- Geschichte: Namen und Aussehen von Mia (11), Jonas (12) und Camille (12) selbst festgelegt (bestätigt).
+- Fünf Seiten statt zwei für die zwei Kompetenzen (bestätigt); Lehnwörter auf Kapitel 2 verschoben.
+- Marken: Labello und Duplo wegen schwacher Belege weggelassen; Lego als Gegenbeispiel.
+- Fundbuch nur Spur → Wort, ohne Herkunft, und nach den Übungen, damit es keine Übung löst.
+- Wo die Quellen vom Auftrag abwichen (a. u. c. im Alltag unüblich, Trier „um 17 v. Chr.“, Amphitheater 2. Jh.),
+  bin ich den Quellen gefolgt und habe es im Checkpoint gesagt.
+- Pages-Einstellung ließ sich über den Proxy nicht lesen (403); bestätigt über die erreichbare Vorschau und die
+  Ausgabe des Jobs `deploy`.
+- Skill-Lücke: Ein Skript in `scripts/` braucht `@types/node` und eine Referenz-Zeile, weil `vp check` es
+  typprüft; das sagt kein Skill.
+- Plan-Aufgaben „Push/Publish“ hat der Mensch per Merge erledigt; die Aufgabe „publish“ darum mit Grund übersprungen.
