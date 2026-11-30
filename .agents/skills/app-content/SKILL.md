@@ -5,59 +5,150 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+„Spurensuche: Latein lebt“ – eine Einheiten-App Latein (lernapps/apps#543). Lernende gehen mit zwei erfundenen
+Kindern auf Schatzsuche durch Trier und den Alltag und tragen jeden Fund in ein wachsendes **Fundbuch** ein: die Spur
+von heute und das lateinische Wort, auf das sie zurückgeht.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+- Fach Latein, 2. Fremdsprache am Gymnasium. Stufe 5-6 = 1. und 2. Lernjahr. Kein Land: Ordnung und Stufe kommen aus der
+  Lernlandkarte `map/latein.yaml` (lernapps/apps), Strang `antike-kultur`. Kein Lehrplan nötig (Karte gibt die Ordnung).
+- Einheiten-App: `subject: latein` in `src/app.yaml` (Karte `explainerFocus: competency`). Jede Seite übt Kompetenzen
+  eines Strangs; in Kapitel 1 ist das `antike-kultur`.
+- Kein Material des Creators; Inhalte aus geprüften Quellen (siehe „Sources“).
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel 1 `antike-um-uns` „Antike um uns herum“ (5-6), Ordner `src/antike-um-uns/`:
+
+- Wiederholung `das-brauchst-du.yaml`: `recap: [latein/roemische-goetter, latein/stadt-rom]` (geübt in den Apps
+  latein-goetter-helden und latein-familie-in-rom).
+- `antike-im-alltag` – „Ich kann in meinem Alltag Spuren der Antike entdecken, zum Beispiel in Produktnamen, Werbung
+  und Gebäuden, und ihre Herkunft erklären.“ Seiten `bauten-in-trier.yaml`, `namen-im-alltag.yaml`.
+- `kalender-und-zeitrechnung` – „Ich kann erklären, woher unser Kalender stammt, und römische Monatsnamen und
+  Datumsangaben wie ‚ab urbe condita‘ verstehen.“ Seiten `monatsnamen.yaml`, `wochentage.yaml`, `jahre-zaehlen.yaml`.
+
+Später (erst nach Go des Creators, als `increment/7-8` und `increment/9-10`):
+
+- Kapitel 2 „Lateinische Wörter wandern“ (7-8): `lehn-und-fremdwoerter`, `latein-und-moderne-sprachen`,
+  `lateinische-wendungen`. Hierher gehören die Lehnwörter aus der Römerzeit (Mauer, Fenster, Wein, Ziegel, Straße,
+  Käse, Münze, Keller, Kiste, Pforte – alle bei DWDS geprüft; „Kalender“ und „Turm“ sind spätere Entlehnungen).
+- Kapitel 3 „Auf Stein und in Europa“ (9-10): `inschriften-und-abkuerzungen`, `latein-in-europa`.
+
+Nicht in dieser App: Wortbildung (latein-wortbaum), Mythen in Kunst und Film, Geschichte bis zur Spätantike,
+römische Zahlen (latein-familie-in-rom).
+
+Übungs-Ids je Seite stehen in der Seitendatei; jede Id beginnt mit dem Kürzel der Seite (`monat-`, `bau-`, `name-`,
+`tag-`, `jahr-`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Eine Inhaltsseite hat diese Abschnitte, Ids auf allen Seiten gleich, Titel passend zur Seite:
+
+1. `einstieg` – Szene mit Mia und Jonas (Bild) und eine leichte Einstiegsaufgabe, bevor etwas erklärt wird. Der
+   Einstieg verrät die Antwort der Einstiegsaufgabe nicht.
+2. `erklaerung` – kurze Erklärung mit dem Bild der Seite (Monatsband, Schatzkarte, Tabelle, Zeitleiste); ein
+   Merke-Kasten nur, wo eine Fehlvorstellung droht.
+3. `woerter` – Aussprachehinweise als Text, dann ein `vocabulary`-Block „Wörter für die Übungen“.
+4. `uebung` – mindestens 4 Übungen, leicht → schwer, wechselnde Typen.
+5. `fundbuch` – die Fundbuch-Seite (Bild), nach den Übungen, damit sie keine Übung löst; ein Satz Rückblick und
+   der nächste Schritt der Schatzsuche.
+
+Länge: höchstens 350 Wörter Text und 350 Wörter in Aufgaben/Rückmeldungen je Seite. Die Wiederholungsseite hat nur
+Text, eine Szene und höchstens 2 Übungen.
+
+**Geschichte (erfunden, jede Seite sagt es einmal in der Bildunterschrift oder im Text):**
+
+- Mia, 11 Jahre, kurze braune Haare, rote Jacke. Jonas, 12 Jahre, schwarze Locken, Brille, blaue Jacke mit Rucksack.
+  Beide wohnen heute in Trier und lernen seit diesem Jahr Latein.
+- Anliegen: Sie suchen in Trier und im Alltag Spuren der Römer und schreiben jeden Fund ins Fundbuch.
+- Kapitel 1: 0 bekommen das leere Fundbuch → 1 Römerbauten in Trier → 2 Namen im Supermarkt → 3 Kalender im
+  Klassenzimmer → 4 Brief an eine Austauschschülerin (Wochentage) → 5 Jahreszahlen, Rückblick.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Lernende werden geduzt. Kurze Sätze.
+- „Spur“ = was man heute sieht oder hört; „Fund“ = Spur mit ihrem lateinischen Wort; „Fundbuch“; „auf ein
+  lateinisches Wort zurückführen“. Nie „Etymologie“ im Lernendentext.
+- Namen im deutschen Text deutsch (Jupiter, Juno, Mars, Caesar, Augustus, Janus); Latein mit Makrons nur, wo Latein
+  gezeigt wird, kursiv: *Iānuārius*.
+- Daten: „v. Chr.“, „n. Chr.“; „überliefert“ bei 753 v. Chr.; „um 17 v. Chr.“ für die Gründung Triers.
+- Unsicheres sagen: „Woher der Name kommt, weiß man nicht sicher“ (Aprīlis); „Schon die Römer waren sich nicht
+  einig“ (Maius, Iūnius).
+- Aussprache (restituiert), als Text vor dem `vocabulary`-Block: c = k, ae = „ai“, v = w, i vor Vokal am Wortanfang
+  = j (*Iānus* „Jaanus“); ein Strich über dem Vokal heißt: lang sprechen.
+- Feld für die Bedeutung in Daten: `bedeutung`, nie `de`.
+
+**Makrons (je Wort in en.wiktionary geprüft, Liste in `.vibe/recherche-kapitel-1.md`):**
+Iānuārius, Iānus, Februārius, februa (Pl. von februum), Mārtius, Mārs (Mārtis), Aprīlis, aperīre, Maius, Maia,
+Iūnius, Iūnō, Iūlius, Quīntīlis, Sextīlis, Augustus, September, Octōber, November, December, septem, octō, novem,
+decem, mēnsis, annus, diēs, lūna, Mercurius (Mercuriī), Iuppiter (Iovis), Venus (Veneris), Sāturnus (Sāturnī), sōl
+(sōlis), ab urbe conditā (*conditā* kurzes i!), urbs, kalendae, Augusta Trēverōrum, Trēverī, porta, niger/nigra,
+thermae, amphitheātrum, audī/audīre, niveus/nivea, nix (nivis), volvō/volvere, Rōma, Caesar, forum, circus,
+imperātor, anima, sāna, corpore, sānō.
+
+Schreibaufgaben verlangen keine Längenstriche (`accents: ok`); der Aufgabentext sagt: „Längenstriche musst du nicht
+schreiben.“
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- **Spur zurückführen** (zuordnen): `matching`, links die Spur von heute, rechts das lateinische Wort oder die
+  Herkunft (≤ 35 Zeichen). Beispiel `monatsnamen.yaml`, `monat-herkunft-zuordnen`.
+- **Echt oder nicht?** (beurteilen): `true-false` mit `hint`; die Rückmeldung begründet mit einem anderen Beispiel als
+  die Erklärung. Gegenbeispiel Lego (dänisch „leg godt“).
+- **Wort finden** (benennen): `language-task` `gap` oder `write`, `accents: ok`, `mistakes` für typische
+  Verwechslungen; bei `choice` ist `mistakes.answer` das Lückenwort.
+- **Ordnen**: `ordering` (Monate im alten Jahr, Ereignisse nach Zeit).
+- **Erklärung wählen** (erklären): `single-choice`, falsche Optionen sind echte Fehlvorstellungen (Volksetymologie,
+  Latein und Germanisch verwechselt), jede `info` nennt den Grund. Optionen werden nicht gemischt: die richtige
+  Option steht auf jeder Übung an einer anderen Stelle.
+- **Umrechnen** (nur `jahre-zaehlen`): ein `generated`, Jahr n. Chr. → Jahr seit Gründung Roms (753 + Jahr), feste
+  Zeitpunkte aus `src/data/jahre.yaml`, kein Jahr 0, ein Beispiel vorher.
+- Kein Markdown in Übungsfeldern; Übungsbeispiele ≠ Erklärbeispiele; Auswahl im Text mit „●“ markieren.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- **Fundbuch** (wachsendes Bild): `src/images/fundbuch-<seite>.svg`, erzeugt von `npm run fundbuch`
+  (`scripts/fundbuch.ts`) aus `fundbuch/funde.yaml`. Ein Fund: `{ id, seite, spur, latein, herkunft }`; `seite` ist die
+  Seiten-Id. Das Bild zeigt die neuen Funde der Seite und „Funde bisher: n“. Nie von Hand ändern.
+- **Erklärbilder** (eigenes SVG je Seite): Monatsband (`monatsband.svg`), Schatzkarte Trier, Amphitheater-Zeichnung,
+  Wochentags-Tabellen (Block `table`, höchstens 2 Spalten), Zeitleiste (`timeline`).
+- **Szenen**: Mia und Jonas nach `references/story-characters.svg` der Skill `lernapps-exercise-patterns` (Kopf, runder
+  Körper, Umrisse). Mia = Figur „kind-a“ (braun, rot), Jonas = „kind-b“ (Locken, Brille, blau). Wörter stehen im
+  Seitentext, nicht im Bild.
+- SVG: `viewBox` 640 breit, Schrift ≥ 24 (Namen 30), unten ≥ 50 px frei, jede Markierung in einer Legende.
+  Farben: Papier #fbf6e9, Linien #7a5a35, Latein kursiv.
+- Fotos: nur nachweislich gemeinfrei (Commons), mit `source` und `licence`. Kein CC BY-SA (Creator). Keine
+  Markenlogos, keine Werbung (Markennamen nur als Text).
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Alle Quellen geöffnet am 30.11.2026, Details und Adressen in `.vibe/recherche-kapitel-1.md`.
+
+- Makrons: en.wiktionary (je Wort).
+- Monate: en/de.wikipedia „Roman calendar“/„Römischer Kalender“, Ovid Fasti V und VI (thelatinlibrary.com).
+- Kalender: en.wikipedia „Julian calendar“, „Gregorian calendar“, „Ab urbe condita“, „Anno Domini“;
+  de.wikipedia „Ab urbe condita (Chronologie)“.
+- Wochentage: en.wikipedia „Names of the days of the week“; de.wikipedia „Montag“ … „Sonntag“, „Samstag“.
+- Marken: audi.com (Audi = „Horch!“), beiersdorf.com (Nivea von nix/nivis, 1911), de/en.wikipedia „Volvo“ (volvō, 1915),
+  asics.com (Anima Sana In Corpore Sano), lego.com (Lego aus „leg godt“; Latein-Ähnlichkeit Zufall). Nicht verwendet:
+  Labello, Duplo (schwach belegt).
+- Trier: zentrum-der-antike.de, de.wikipedia „Trier“, „Porta Nigra“, „Kaiserthermen (Trier)“, „Amphitheater (Trier)“.
+- Bilder: Commons `File:Trier_Porta_Nigra_BW_3.JPG`, `File:Trier_Kaiserthermen_BW_1.JPG` (Berthold Werner, gemeinfrei).
+- Ungeprüft: Firmenseite Volvo, UNESCO-Seite (nicht erreichbar).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Kompetenzen des Kapitels aus `map/latein.yaml` (lernapps/apps) nehmen, Ids nicht umformulieren; Reihenfolge nach
+   `requires`.
+2. Ordner `src/<kapitel>/` mit `chapter.yaml`, in `src/app.yaml` unter `chapters` anhängen.
+3. Fakten mit geöffneten Quellen belegen, neue lateinische Wörter mit Makrons in Wiktionary prüfen und oben in die
+   Makron-Liste eintragen.
+4. Seiten nach „Content structure“, Übungen nach „Exercise patterns“.
+5. Neue Funde an `fundbuch/funde.yaml` anhängen (`seite` = neue Seiten-Id), `npm run fundbuch`, Bilder in den
+   Abschnitt `fundbuch` der Seite.
+6. `npx --no -- lernapps check`, Screenshots bei 360 px ansehen, committen.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.
