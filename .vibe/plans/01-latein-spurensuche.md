@@ -29,7 +29,22 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer`: Lernende brauchen Erklärung und Herleitung (Bild, Fundbuch) vor dem Üben; Übungen dazwischen.
+  Kein Spiel, kein Timer (vom Auftrag gesetzt).
+- Einheiten-App `subject: latein`, alle Seiten im Strang antike-kultur (Auftrag, Karte `explainerFocus: competency`).
+- Erste Version: nur Kapitel 1, 1 Wiederholungsseite + 5 Seiten (2 für antike-im-alltag, 3 für
+  kalender-und-zeitrechnung), Begründung unter Notes (guess).
+- Fundbuch als Skript-erzeugte SVG-Seite je Seite, Daten in `fundbuch/funde.yaml` außerhalb von `src/` (guess).
+- Fundbuch steht nach den Übungen, damit es keine Übung löst (guess).
+- „ab urbe conditā“: Die Seite sagt, dass die Römer meist nach Konsuln datierten und die Zählung ab 753 v. Chr.
+  (überliefertes Datum) vor allem später gebraucht wurde – laut Quellen (Abweichung vom Auftrag in der Gewichtung,
+  nicht im Inhalt).
+- Monatsherkunft vorsichtig: Aprīlis unsicher; Maius und Iūnius „schon die Römer waren sich nicht einig“ (Ovid).
+- Marken: nur Audi, Nivea, Volvo, ASICS (Firmen- oder Wikipedia-Beleg); Lego als belegtes Gegenbeispiel; Labello
+  und Duplo nicht (schwach belegt) (guess).
+- Lehnwörter wie Mauer, Fenster, Wein bleiben in Kapitel 2 (`lehn-und-fremdwoerter`) (guess).
+- Geschichte: zwei erfundene Kinder aus Trier, Mia (11) und Jonas (12), gezeichnet nach der Vorlage (guess).
+- Nur Deutsch (guess). Kein Hören/Sprechen: keine Stimme für Latein.
 
 ## Notes
 
@@ -82,6 +97,35 @@ Seite“ ein und bleibt unter 350 Wörtern.
 - Jahre: Sie rechnen n. Chr. ↔ a. u. c. (753 + Jahr) und begründen. Fehlvorstellungen: „Die Römer zählten nach
   Christi Geburt“; Rechenfehler mit Jahren v. Chr.
 
+### Quellen (geöffnet, Details und alle 80 Adressen in `.vibe/recherche-kapitel-1.md`)
+
+- Makrons: en.wiktionary (je Wort geöffnet; Liste kommt in den Content-Guide). Achtung: *conditā* (kurzes i, von
+  *condere* „gründen“), nicht *condītā* („gewürzt“).
+- Monate: en/de.wikipedia „Roman calendar“, „Römischer Kalender“; Ovid, Fasti V (Maius: drei Deutungen, „non satis
+  est liquido cognita causa mihi“) und VI (Iunius: Juno, iuniores, iungere) bei thelatinlibrary. Aprīlis: Herkunft
+  unsicher (aperīre, Aphrodite/Apru, aprīcus). Quīntīlis → Iūlius 44 v. Chr., Sextīlis → Augustus 8 v. Chr.;
+  Amtsjahr ab 1. Januar seit 153 v. Chr.
+- Kalender: Julianischer Kalender ab 1.1.45 v. Chr.; 46 v. Chr. mit 445 Tagen (eine Quelle: 446 → Zahl weglassen,
+  nur „sehr langes Jahr“); 1582: auf Do 4.10. folgte Fr 15.10. (Gregor XIII.).
+- Jahreszählung: 753 v. Chr. ist Varros überliefertes Datum (andere antike Autoren: 752, 748, 814). Die Zählung
+  a. u. c. war in der Antike **nicht** üblich: Man benannte Jahre nach den Konsuln; Livius' Werk heißt „Ab urbe
+  conditā“. Anno Domini: Dionysius Exiguus, 525. → Die Seite sagt das so.
+- Wochentage: en.wikipedia „Names of the days of the week“, de.wikipedia „Wochentag“, „Dienstag“, „Sonntag“,
+  en.wiktionary (lundi … dimanche). Dienstag: germanischer Gott (Tiu/Thingsus), Gleichsetzung unsicher → vorsichtig
+  formulieren. samedi/sabato/Samstag vom Sabbat, nur Saturday von Saturn.
+- Marken: audi.com (Horch → audī), beiersdorf.com (Nivea, nix/nivis, 1911), en/de.wikipedia „Volvo“ (volvō, SKF
+  1915; volvocars.com 403, nicht geprüft), asics.com (Anima Sana In Corpore Sano), lego.com (Lego aus dän. „leg godt“,
+  Ähnlichkeit mit Latein „purely coincidental“ → Gegenbeispiel). Labello (labium + bellus): nur Herstellerangabe
+  über Wikipedia → nicht verwendet (guess). Duplo: schwach belegt → nicht verwendet.
+- Trier: zentrum-der-antike.de (Amt für Kulturerbe RLP), de.wikipedia „Trier“, „Porta Nigra“, „Kaiserthermen
+  (Trier)“, „Amphitheater (Trier)“. Gründung um 17 v. Chr.; Porta Nigra ab 170 n. Chr., Name mittelalterlich;
+  Kaiserthermen um 300, nie als Bad fertig; Amphitheater 2. Jh., bis zu 18 000 Zuschauer; Welterbe seit 1986
+  (unesco.org 503, nicht geprüft).
+- Bilder (Commons): Porta Nigra `File:Trier_Porta_Nigra_BW_3.JPG` (Berthold Werner, gemeinfrei),
+  Kaiserthermen `File:Trier_Kaiserthermen_BW_1.JPG` (Berthold Werner, gemeinfrei), Amphitheater
+  `File:Trier_Roman_amphitheatre_in_October_2011.JPG` (Nick-D, CC BY-SA 3.0). Alles andere zeichne ich als SVG.
+- Ungeprüft: Volvo-Firmenseite, UNESCO-Seite (beide nicht erreichbar).
+
 ### Umfang
 
 - Drin: Nachwirken der Antike in Trierer Bauten, in Namen, im Kalender (Monate, Wochentage, Jahreszählung,
@@ -126,13 +170,13 @@ Seite“ ein und bleibt unter 350 Wörtern.
 - [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -193,11 +237,67 @@ Quelle aller Antworten: Bauauftrag des Creators (Orchestrator-Session) zu lernap
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Muster (Patterns).** Alle Seiten: Einstiegsaufgabe vor der Erklärung → Erklärung mit Bild → Merke (nur wo eine
+Fehlvorstellung droht) → `vocabulary` „Wörter für die Übungen“ mit Aussprache als Text davor → mind. 4 Übungen, leicht →
+schwer. Abschnitt-Ids überall gleich: `einstieg`, `erklaerung`, `woerter`, `uebung`, `fundbuch`.
+
+- *Spur zurückführen* (zuordnen): `matching` heutige Spur → lateinisches Wort (rechts ≤ 35 Zeichen).
+- *Echt oder nicht?* (beurteilen): `true-false` mit `hint`, Begründung im Feedback mit fremdem Beispiel.
+- *Wort finden* (benennen): `language-task` `write`/`gap`, `accents: ok`, Aufgabentext sagt „Längenstriche musst du
+  nicht schreiben“; `mistakes` für typische Verwechslungen.
+- *Ordnen*: `ordering` (Monate nach altem Kalender; Bauten nach Zeit).
+- *Erklärung wählen* (erklären): `single-choice` mit plausiblen falschen Erklärungen (Volksetymologie, Verwechslung
+  Latein/Germanisch), jede mit Grund.
+- *Umrechnen* (Jahre): `generated`, Jahr n. Chr. → a. u. c. (753 + n) und zurück, Fehler „+ 754“, „− 753“ diagnostiziert.
+
+**Bilder.**
+- *Fundbuch* (das wachsende Bild): eine aufgeschlagene Notizbuchseite als SVG je Seite, links die Spur von heute,
+  rechts das lateinische Wort mit Makrons; die Funde früherer Seiten als Zahl „Funde bisher: n“. Erzeugt von
+  `scripts/fundbuch.ts` aus `fundbuch/funde.yaml` (außerhalb von `src/`, nur das Skript liest es) nach
+  `src/images/fundbuch-<seite>.svg`. Ein Fund = `{ id, seite, kapitel, spur, latein, bedeutung }`. Kapitel 2/3 hängen
+  Funde an und bekommen ihre Seiten von selbst. Das Fundbuch steht **am Ende** der Seite (Abschnitt `fundbuch`, nach
+  den Übungen), damit es keine Übung löst. Lernhandlung: Lernende sehen, was sie selbst herausgefunden haben, und
+  lesen ab, wie viele Funde zusammenkommen.
+- *Schatzkarte Trier* (Seite 1): schematisches SVG der Römerstadt (Mosel, Brücke, Porta Nigra im Norden,
+  Kaiserthermen, Amphitheater im Osten), nummerierte Marker mit Legende; zeigt Lage, nicht Namen der Funde vor der Übung.
+- *Fotos*: Porta Nigra, Kaiserthermen (gemeinfrei), Amphitheater (CC BY-SA 3.0) mit Nachweis.
+- *Szene*: je Seite eine kleine Szene mit den zwei erfundenen Kindern (Vorlage story-characters.svg), als erfunden
+  gekennzeichnet.
+- *Monatsband* (Seite 3): zwei Reihen: altes Jahr ab Mārtius (1–10) und heutiges Jahr ab Januar; zeigt die
+  Verschiebung um zwei. *Wochentags-Tabelle* (Seite 4): höchstens 2 Spalten bei 360 px → je Tag eine Zeile
+  „Latein → Französisch“, Deutsch in einer eigenen Tabelle. *Zeitleiste* (Seite 5): `timeline` aus
+  `src/data/ereignisse.yaml` (753 v. Chr. überliefert, 46/45 v. Chr., 525, 1582).
+
+**Daten.** `src/data/ereignisse.yaml` (Zeitleiste); `src/data/jahre.yaml` falls die Umrechnung Schritte mit allen
+Zahlen braucht. Felder für die Bedeutung heißen `bedeutung`, nie `de`.
+
+**Komponenten.** Keine: Zuordnen, Ordnen, Schreiben und Rechnen können die eingebauten Übungen.
+
+**Geschichte (guess).** Zwei erfundene Kinder aus Trier, Mia (11) und Jonas (12), gehen auf Schatzsuche und führen
+das Fundbuch. Jede Seite: wo sie stehen (Szene), was sie finden, was als Nächstes kommt.
+
+**Seiten (Einstieg · Wechsel · Belohnung · Geschichte).**
+- 0 `das-brauchst-du`: kurzer Selbstcheck im Kopf, eine Zuordnung Gott → Aufgabe, eine Frage Kolosseum → Amphitheater
+  (≤ 2 Übungen) · Lesen, Tun · „Du bist bereit für die Schatzsuche“ · Mia und Jonas bekommen das leere Fundbuch.
+- 1 `bauten-in-trier`: Einstieg: Foto der Porta Nigra – „Wozu diente dieser Bau?“ · Karte ansehen, Fotos vergleichen,
+  zuordnen, schreiben · erste drei Funde im Fundbuch · Start am Tor, Ziel: noch mehr Spuren in der Stadt.
+- 2 `namen-im-alltag`: Einstieg: Einkaufszettel mit Namen – „Welcher klingt nach Latein?“ · Namen zerlegen, echt oder
+  nicht beurteilen (Lego als Gegenbeispiel) · Funde Audi, Nivea, Volvo, ASICS · im Laden; Mias Frage zum Datum führt
+  zum Kalender.
+- 3 `monatsnamen` (Musterseite): Einstieg: „Septem heißt sieben. Warum ist der September dann der 9. Monat?“ (Vermutung
+  wählen, aufgelöst in der Erklärung) · Monatsband lesen, ordnen, schreiben · 12 Monatsnamen im Fundbuch ·
+  Kalender im Klassenzimmer; nächster Schritt: die Wochentage.
+- 4 `wochentage`: Einstieg: lundi – „An welchen Himmelskörper erinnert dich das?“ · Tabellen vergleichen, zuordnen,
+  falsche Gleichsetzung erkennen · Wochentage im Fundbuch · Brief an eine Austauschschülerin; nächster Schritt: Jahre.
+- 5 `jahre-zaehlen`: Einstieg: Grabstein/Schild „Trier, 2000 Jahre“ – „Seit wann zählt man so?“ · Zeitleiste lesen,
+  umrechnen (generated), Erklärung wählen · Fundbuch-Bilanz und Rückblick aufs Kapitel · Ende der Schatzsuche
+  Kapitel 1; Ausblick auf Kapitel 2.
+
+**Was die App nicht kann.** Kein Hören/Sprechen (keine Stimme für Latein); nur aufgeschriebene Antworten werden
+geprüft; eine richtige, nicht gelistete Schreibweise zählt als falsch (die Seite sagt, dass man nachfragen darf).
+
+**Wie ein späterer Agent anbaut.** Neues Kapitel als Ordner unter `src/`, Funde an `fundbuch/funde.yaml` anhängen,
+`npm run fundbuch` (Skript) erzeugt die SVGs; Muster und Makron-Liste im Content-Guide.
 
 ## Code
 
@@ -222,11 +322,17 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite monatsnamen bauen: Fundbuch-Skript (fundbuch/funde.yaml → src/images/fundbuch-*.svg), Monatsband-SVG, Szene, 4+ Übungen; zeigt die Herkunft aller 12 Monatsnamen
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Wiederholungsseite das-brauchst-du (recap: latein/roemische-goetter, latein/stadt-rom) mit Szene und höchstens 2 Übungen
+- [ ] Seite bauten-in-trier: Schatzkarte-SVG, drei Commons-Fotos mit Nachweis, Fundbuch-Seite, 4+ Übungen; zeigt Porta Nigra, Kaiserthermen, Amphitheater und ihr lateinisches Wort
+- [ ] Seite namen-im-alltag: Szene im Laden, Fundbuch-Seite, 4+ Übungen; zeigt belegte lateinische Markennamen und Lego als Gegenbeispiel
+- [ ] Seite wochentage: Tabellen Latein→Französisch und Deutsch, Fundbuch-Seite, 4+ Übungen; zeigt romanische vs. germanische Herkunft
+- [ ] Seite jahre-zaehlen: Zeitleiste aus src/data/ereignisse.yaml, generated-Umrechnung a. u. c., Fundbuch-Bilanz, 4+ Übungen; zeigt Caesars Reform, 1582 und die nachantike Zählung n. Chr.
+<!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="sans-serif">
+  <title>Skizze Fundbuch, Seite „Monatsnamen“</title>
+  <rect x="10" y="10" width="620" height="450" rx="14" fill="#fbf6e9" stroke="#7a5a35" stroke-width="4"/>
+  <text x="30" y="56" font-size="30" font-weight="bold">Fundbuch · Seite 3</text>
+  <text x="30" y="96" font-size="24">Spur heute</text><text x="340" y="96" font-size="24">lateinisches Wort</text>
+  <line x1="30" y1="106" x2="610" y2="106" stroke="#7a5a35"/>
+  <text x="30" y="146" font-size="24">Januar</text><text x="340" y="146" font-size="24" font-style="italic">Iānuārius ← Iānus</text>
+  <text x="30" y="186" font-size="24">März</text><text x="340" y="186" font-size="24" font-style="italic">Mārtius ← Mārs</text>
+  <text x="30" y="226" font-size="24">Juli</text><text x="340" y="226" font-size="24" font-style="italic">Iūlius ← Caesar</text>
+  <text x="30" y="266" font-size="24">September</text><text x="340" y="266" font-size="24" font-style="italic">September ← septem</text>
+  <text x="30" y="306" font-size="24">…</text>
+  <text x="30" y="430" font-size="24">Funde bisher: 7 · neu: 12</text>
+</svg>
