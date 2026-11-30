@@ -33,7 +33,67 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+### Fach und Kompetenzen
+
+- Einheiten-App, `subject: latein` (Karte `explainerFocus: competency`), kein `strand`. Alle Seiten der ersten
+  Version üben Kompetenzen eines Strangs: `latein/antike-kultur`.
+- Karte gelesen: `map/latein.yaml` aus lernapps/apps (Klon, nur gelesen), Strang `antike-kultur`.
+- Kapitel 1 „Antike um uns herum“ (5-6), erste Version:
+  - `antike-im-alltag` – „Ich kann in meinem Alltag Spuren der Antike entdecken, zum Beispiel in Produktnamen,
+    Werbung und Gebäuden, und ihre Herkunft erklären.“ requires: roemische-goetter, stadt-rom.
+  - `kalender-und-zeitrechnung` – „Ich kann erklären, woher unser Kalender stammt, und römische Monatsnamen und
+    Datumsangaben wie ‚ab urbe condita‘ verstehen.“ requires: roemische-goetter.
+- Kapitel 2 „Lateinische Wörter wandern“ (7-8, später): `lehn-und-fremdwoerter`, `latein-und-moderne-sprachen`,
+  `lateinische-wendungen`. Kapitel 3 „Auf Stein und in Europa“ (9-10, später): `inschriften-und-abkuerzungen`,
+  `latein-in-europa`.
+- Wiederholung: beide Voraussetzungen üben andere Apps des Creators: `roemische-goetter` in latein-goetter-helden
+  (Seiten goetterfamilie, goetter-griechisch-roemisch: Jupiter, Juno, Mars, Merkur, Venus, Saturn, Janus kommen vor),
+  `stadt-rom` in latein-familie-in-rom (Seite tag-in-rom/stadt: Forum, Kapitol, Kolosseum = Amphitheater, Circus).
+  Darum eine Sammel-Wiederholung „Das brauchst du hier“ am Anfang von Kapitel 1 mit
+  `recap: [latein/roemische-goetter, latein/stadt-rom]` – mit der Karte geprüft: genau die requires der beiden
+  Kompetenzen.
+
+### Seiten (Kapitel `antike-um-uns`)
+
+| Seite | Kompetenz | Was sie zeigt | Voraussetzungen, die die App nicht übt |
+|---|---|---|---|
+| 0 `das-brauchst-du` | recap | Götter (Jupiter, Juno, Mars, Merkur, Venus, Saturn), Orte in Rom (Forum, Kolosseum als Amphitheater, Circus) | – (ist selbst die Wiederholung) |
+| 1 `bauten-in-trier` | antike-im-alltag | Römische Bauten in Trier erkennen und auf ihr Vorbild/lat. Wort zurückführen (porta, thermae, amphitheātrum) | stadt-rom (Kolosseum = Amphitheater) |
+| 2 `namen-im-alltag` | antike-im-alltag | Firmen- und Produktnamen mit echter lateinischer Herkunft (Audi, Nivea, Volvo …) und Götternamen in Namen | roemische-goetter |
+| 3 `monatsnamen` | kalender-und-zeitrechnung | Monatsnamen: Götter, Herrscher, Zahlwörter; warum der September der 9. Monat ist | roemische-goetter |
+| 4 `wochentage` | kalender-und-zeitrechnung | Wochentage: romanische Namen aus dem Latein, deutsche teils über germanische Götter | roemische-goetter |
+| 5 `jahre-zaehlen` | kalender-und-zeitrechnung | Caesars Kalenderreform, Schaltjahr, „ab urbe conditā“ umrechnen, „n. Chr.“ ist nachantik | – |
+
+Begründung für mehrere Seiten je Baustein: Beide Kompetenzen bündeln verschiedene Arten von Spuren, die je eine
+eigene Herleitung brauchen (Gebäude ↔ Namen; Monat ↔ Woche ↔ Jahr). Eine Seite je Art hält „ein neuer Schritt je
+Seite“ ein und bleibt unter 350 Wörtern.
+
+### Wie Lernende dorthin kommen (Herleitung) und welche Fehlvorstellung das Feedback fängt
+
+- Bauten: Sie vergleichen Grundform und Zweck mit dem Vorbild in Rom (Kolosseum → Amphitheater) und leiten aus dem
+  lateinischen Wort den Zweck ab. Fehlvorstellung: „Porta Nigra“ sei ein römischer Name – der Name ist mittelalterlich;
+  „alles Alte ist römisch“.
+- Namen: Sie zerlegen den Namen, finden das lateinische Wort und prüfen, ob die Herkunft belegt ist. Fehlvorstellung:
+  Volksetymologie („klingt lateinisch, also ist es Latein“, z. B. Lego).
+- Monate: Sie lesen den Namen, finden Gott/Herrscher/Zahlwort und begründen damit. Fehlvorstellung: „September =
+  7. Monat heute“ / Zahl im Namen passt nicht → Jahr begann früher im März. Aprīlis: Herkunft unsicher.
+- Wochentage: Sie stellen Latein, Französisch/Italienisch und Deutsch nebeneinander. Fehlvorstellung: „Donnerstag kommt
+  direkt aus dem Latein“ – er kommt von einem germanischen Gott, den man mit Jupiter gleichsetzte.
+- Jahre: Sie rechnen n. Chr. ↔ a. u. c. (753 + Jahr) und begründen. Fehlvorstellungen: „Die Römer zählten nach
+  Christi Geburt“; Rechenfehler mit Jahren v. Chr.
+
+### Umfang
+
+- Drin: Nachwirken der Antike in Trierer Bauten, in Namen, im Kalender (Monate, Wochentage, Jahreszählung,
+  Kalenderreformen).
+- Nicht drin: Wortbildung (#528 Wortbaum), Mythen in Kunst und Film (#541), Geschichte bis zur Spätantike (#542),
+  Lehnwörter (`lehn-und-fremdwoerter`, Kapitel 2), Inschriften (Kapitel 3), römische Zahlen (geübt in
+  latein-familie-in-rom).
+- Datenumfang: alle 12 Monatsnamen, alle 7 Wochentage (Latein, Französisch, Italienisch, Deutsch), drei Trierer
+  Bauten (Porta Nigra, Kaiserthermen, Amphitheater), nur Markennamen mit belegter lateinischer Herkunft.
+- Sprache: Deutsch; lateinische Wörter mit Makrons; Französisch/Italienisch nur als Vergleich bei den Wochentagen.
+- Übungen: nur Übungen, die die App prüft. Kein Hören und Sprechen: Für Latein gibt es keine Stimme; Aussprache steht
+  als Text vor dem `vocabulary`-Block.
 
 ## Explore
 
@@ -44,26 +104,26 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] (skipped: Schon bei init erledigt: Archetyp explainer gesetzt, Skills installiert, Aufgaben im Plan) Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
 - [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
@@ -80,19 +140,32 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Answers
 
-<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
+Quelle aller Antworten: Bauauftrag des Creators (Orchestrator-Session) zu lernapps/apps#543, Wortlaut gekürzt.
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: „Ich erkenne Spuren der Antike und der lateinischen Sprache in meinem Alltag, in Wörtern, Inschriften und in
+  der Geschichte Europas.“ Didaktik: „Eine Schatzsuche durch Trier und den Alltag. Jeder Fund (Monatsnamen,
+  Wochentage, Firmennamen, Lehnwörter, Redewendungen, Inschriften) kommt in ein wachsendes ‚Fundbuch‘ und wird auf
+  sein lateinisches Wort zurückgeführt.“
+- Learners: „Fach latein · Stufen 5-6, 7-8, 9-10. Latein ist die 2. Fremdsprache am Gymnasium; 5-6 = 1. und 2.
+  Lernjahr.“ Erste Version: nur 5-6.
+- Model and focus: nicht gefragt. Annahme (guess): Vorbild sind die Schwester-Apps des Creators
+  (latein-wortbaum, latein-goetter-helden, latein-familie-in-rom); Fokus auf Übungen mit Herleitung und dem
+  wachsenden Fundbuch als Bild.
+- Hurdles: „Wochentage: Die deutschen Namen kommen teils über germanische Götter (Dienstag, Donnerstag, Freitag),
+  die romanischen aus dem Latein – nicht falsch gleichsetzen.“ „Aprīlis (Herkunft unsicher – so sagen).“ „Firmen-
+  und Produktnamen: nur echte, belegbare lateinische Herkunft.“ „Zählung ‚n. Chr.‘ ist nachantik.“
+- Content: Creator: „Fachliche Sorgfalt“-Liste im Auftrag; den Rest schreibe ich aus geprüften Quellen.
+- Amount: „Erste Version = nur Kapitel 1 (5-6): antike-im-alltag, kalender-und-zeitrechnung. Kapitel 2 (7-8) und
+  3 (9-10) später als increment, erst nach Go.“ „Mehrere Seiten je Baustein sind erlaubt, wenn die Didaktik es
+  braucht (begründen).“ „Kapitel 1 beginnt mit ‚Das brauchst du hier‘ mit recap: [latein/roemische-goetter,
+  latein/stadt-rom].“
+- Languages: nicht gefragt. Annahme (guess): nur Deutsch (Erklärungen deutsch, Beispiele lateinisch), wie die
+  Schwester-Apps.
+- Look and feel: fixed by the archetype.
+- Terms: aus dem Auftrag: „Schatzsuche“, „Fund“, „Fundbuch“; „auf sein lateinisches Wort zurückführen“.
+  Annahme (guess): „Spur“ für das, was man im Alltag sieht, „Fund“ für die Spur samt lateinischem Wort.
+- Finding the app: nicht gefragt. Annahme (guess): „Latein Klasse 6 Monatsnamen Herkunft“, „Latein im Alltag“,
+  „römische Spuren Trier“, „Wochentage Herkunft Latein“, „ab urbe condita“.
 
 ## Plan
 
