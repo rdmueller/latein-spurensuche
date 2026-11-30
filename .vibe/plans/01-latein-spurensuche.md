@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -45,6 +45,10 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 - Lehnwörter wie Mauer, Fenster, Wein bleiben in Kapitel 2 (`lehn-und-fremdwoerter`) (guess).
 - Geschichte: zwei erfundene Kinder aus Trier, Mia (11) und Jonas (12), gezeichnet nach der Vorlage (guess).
 - Nur Deutsch (guess). Kein Hören/Sprechen: keine Stimme für Latein.
+- Creator (Freigabe): kein CC-BY-SA-Foto → Amphitheater als eigenes SVG; die zwei gemeinfreien Fotos mit Nachweis.
+- Creator: Marken nur als Text, keine Logos; jede Herleitung mit Beleg im Content-Guide.
+- Creator: Fundbuch nach den Übungen ok; die Erklärung jeder Seite hat ein eigenes Bild (Schatzkarte, Monatsband …).
+- Creator: eine Rechenaufgabe pro Seite reicht; feste Zeitpunkte, kein Jahr 0, Beispiel vorher.
 
 ## Notes
 
@@ -178,9 +182,10 @@ Seite“ ein und bleibt unter 350 Wörtern.
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Plan freigegeben. Korrekturen am Auftrag übernommen. 5 Seiten + Wiederholung passen. Mia und Jonas ja, als erfunden gekennzeichnet.
 
 ### Answers
 
@@ -220,20 +225,21 @@ Quelle aller Antworten: Bauauftrag des Creators (Orchestrator-Session) zu lernap
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Plan freigegeben. Kein CC-BY-SA-Foto (Amphitheater als SVG). Marken nur als Text mit Beleg. Fundbuch nach den Übungen ok, Erklärung braucht eigenes Bild. Eine Rechenaufgabe pro Seite, kein Jahr 0, Beispiel vorher. Nächster Halt: Musterseite monatsnamen.
 
 ### Content method
 
@@ -260,7 +266,7 @@ schwer. Abschnitt-Ids überall gleich: `einstieg`, `erklaerung`, `woerter`, `ueb
   lesen ab, wie viele Funde zusammenkommen.
 - *Schatzkarte Trier* (Seite 1): schematisches SVG der Römerstadt (Mosel, Brücke, Porta Nigra im Norden,
   Kaiserthermen, Amphitheater im Osten), nummerierte Marker mit Legende; zeigt Lage, nicht Namen der Funde vor der Übung.
-- *Fotos*: Porta Nigra, Kaiserthermen (gemeinfrei), Amphitheater (CC BY-SA 3.0) mit Nachweis.
+- *Fotos*: Porta Nigra, Kaiserthermen (gemeinfrei) mit Nachweis; Amphitheater als eigenes SVG (Creator: kein CC BY-SA).
 - *Szene*: je Seite eine kleine Szene mit den zwei erfundenen Kindern (Vorlage story-characters.svg), als erfunden
   gekennzeichnet.
 - *Monatsband* (Seite 3): zwei Reihen: altes Jahr ab Mārtius (1–10) und heutiges Jahr ab Januar; zeigt die
@@ -311,7 +317,7 @@ geprüft; eine richtige, nicht gelistete Schreibweise zählt als falsch (die Sei
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
