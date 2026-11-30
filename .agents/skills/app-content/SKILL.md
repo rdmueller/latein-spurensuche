@@ -164,9 +164,11 @@ Alle Quellen geöffnet am 30.11.2026, Details und Adressen in `.vibe/recherche-k
 3. Fakten mit geöffneten Quellen belegen, neue lateinische Wörter mit Makrons in Wiktionary prüfen und oben in die
    Makron-Liste eintragen.
 4. Seiten nach „Content structure“, Übungen nach „Exercise patterns“.
-5. Neue Funde an `fundbuch/funde.yaml` anhängen (`seite` = neue Seiten-Id), `npm run fundbuch`, Bilder in den
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt
+   (Kapitel 1: 14 Übungen in 5 Schritten, die Rechenaufgabe zweimal).
+6. Neue Funde an `fundbuch/funde.yaml` anhängen (`seite` = neue Seiten-Id), `npm run fundbuch`, Bilder in den
    Abschnitt `fundbuch` der Seite.
-6. `npx --no -- lernapps check`, Screenshots bei 360 px ansehen, committen.
+7. `npx --no -- lernapps check`, Screenshots bei 360 px ansehen, committen.
 
 ## Rules learned from mistakes
 

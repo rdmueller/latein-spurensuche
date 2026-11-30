@@ -113,7 +113,7 @@ blocks:
         given:
           e: { pick: 1, from: { data: jahre } }
         task:
-          text: "Im Jahr {{e.jahr}} n. Chr. {{e.anlass}}. Welches Jahr ist das ab urbe conditā, also seit der Gründung Roms? Rechne wie im Beispiel."
+          text: "Im Jahr {{e.jahr}} n. Chr. {{e.anlass}}. Welches Jahr ist das ab urbe conditā, also seit der Gründung Roms? Denk daran: Ein Jahr 0 gibt es nicht."
         answer: { value: "e.jahr + 753", compare: { number: { format: integer } } }
         mistakes:
           - value: "e.jahr + 754"

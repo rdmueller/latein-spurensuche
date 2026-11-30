@@ -2,3 +2,24 @@
 title: Antike um uns herum
 summary: Römische Bauten in Trier, lateinische Namen im Alltag und unser Kalender – Spuren der Antike, die du jeden Tag siehst.
 pages: [das-brauchst-du, bauten-in-trier, namen-im-alltag, monatsnamen, wochentage, jahre-zaehlen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /antike-um-uns/bauten-in-trier/#bau-zweck-zuordnen
+        - /antike-um-uns/bauten-in-trier/#bau-vorbild-rom
+        - /antike-um-uns/bauten-in-trier/#bau-wort-schreiben
+    - exercises:
+        - /antike-um-uns/namen-im-alltag/#name-bedeutung-zuordnen
+        - /antike-um-uns/namen-im-alltag/#name-asics-bedeutung
+        - /antike-um-uns/namen-im-alltag/#name-lego-latein
+    - exercises:
+        - /antike-um-uns/monatsnamen/#monat-herkunft-zuordnen
+        - /antike-um-uns/monatsnamen/#monat-oktober-platz
+        - /antike-um-uns/monatsnamen/#monat-sextilis-heute
+    - exercises:
+        - /antike-um-uns/wochentage/#tag-franzoesisch-zuordnen
+        - /antike-um-uns/wochentage/#tag-saturday
+        - /antike-um-uns/jahre-zaehlen/#jahr-begriffe-zuordnen
+    - exercises:
+        - /antike-um-uns/jahre-zaehlen/#jahr-auc-umrechnen
+        - /antike-um-uns/jahre-zaehlen/#jahr-auc-umrechnen
