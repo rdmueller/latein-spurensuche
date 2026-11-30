@@ -393,9 +393,25 @@ geprüft; eine richtige, nicht gelistete Schreibweise zählt als falsch (die Sei
 
 ### Entry draft
 
-<!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
-
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Spurensuche: Latein lebt"
+subject: latein
+grades: [6, 7, 8]
+summary: "Du gehst mit Mia und Jonas auf Schatzsuche durch Trier und deinen Alltag: römische Bauten, lateinische Firmennamen, Monatsnamen, Wochentage und die Jahreszählung. Jeden Fund führst du auf sein lateinisches Wort zurück und trägst ihn ins Fundbuch ein."
+url: https://rdmueller.github.io/latein-spurensuche/
+keywords:
+  - Latein im Alltag
+  - Monatsnamen Herkunft
+  - Wochentage Herkunft
+  - ab urbe condita
+  - römische Spuren Trier
+  - Porta Nigra
+  - Kalender Caesar
+creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
+source: https://github.com/rdmueller/latein-spurensuche
+fitness: { account: false, install: false, storage: device, thirdParty: none, checked: false }
+# commit: wird nach dem Merge eingetragen
 ```
 
 ## Retrospective
