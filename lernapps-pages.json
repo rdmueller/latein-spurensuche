@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "subject": "latein",
+  "pages": [
+    {
+      "path": "antike-um-uns/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "latein/roemische-goetter",
+        "latein/stadt-rom"
+      ]
+    },
+    {
+      "path": "antike-um-uns/bauten-in-trier/",
+      "title": "Bauten in Trier",
+      "competencies": [
+        "antike-im-alltag"
+      ]
+    },
+    {
+      "path": "antike-um-uns/namen-im-alltag/",
+      "title": "Namen im Alltag",
+      "competencies": [
+        "antike-im-alltag"
+      ]
+    },
+    {
+      "path": "antike-um-uns/monatsnamen/",
+      "title": "Monatsnamen",
+      "competencies": [
+        "kalender-und-zeitrechnung"
+      ]
+    },
+    {
+      "path": "antike-um-uns/wochentage/",
+      "title": "Wochentage",
+      "competencies": [
+        "kalender-und-zeitrechnung"
+      ]
+    },
+    {
+      "path": "antike-um-uns/jahre-zaehlen/",
+      "title": "Jahre zählen",
+      "competencies": [
+        "kalender-und-zeitrechnung"
+      ]
+    }
+  ]
+}
