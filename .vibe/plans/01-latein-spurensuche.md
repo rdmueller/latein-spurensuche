@@ -330,7 +330,7 @@ geprüft; eine richtige, nicht gelistete Schreibweise zählt als falsch (die Sei
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite monatsnamen bauen: Fundbuch-Skript (fundbuch/funde.yaml → src/images/fundbuch-*.svg), Monatsband-SVG, Szene, 4+ Übungen; zeigt die Herkunft aller 12 Monatsnamen
+- [x] Musterseite monatsnamen bauen: Fundbuch-Skript (fundbuch/funde.yaml → src/images/fundbuch-*.svg), Monatsband-SVG, Szene, 4+ Übungen; zeigt die Herkunft aller 12 Monatsnamen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A

@@ -75,12 +75,13 @@ Text, eine Szene und höchstens 2 Übungen.
 - Daten: „v. Chr.“, „n. Chr.“; „überliefert“ bei 753 v. Chr.; „um 17 v. Chr.“ für die Gründung Triers.
 - Unsicheres sagen: „Woher der Name kommt, weiß man nicht sicher“ (Aprīlis); „Schon die Römer waren sich nicht
   einig“ (Maius, Iūnius).
-- Aussprache (restituiert), als Text vor dem `vocabulary`-Block: c = k, ae = „ai“, v = w, i vor Vokal am Wortanfang
-  = j (*Iānus* „Jaanus“); ein Strich über dem Vokal heißt: lang sprechen.
+- Aussprache (restituiert), als Text vor dem `vocabulary`-Block: c = k, ae = „ai“, v = w, qu = kw, i am Wortanfang vor
+  Vokal oder zwischen Vokalen = j (*Iānus* „Jaanus“, *Maia* „Maija“); ein Strich über dem Vokal heißt Längenstrich:
+  lang sprechen.
 - Feld für die Bedeutung in Daten: `bedeutung`, nie `de`.
 
 **Makrons (je Wort in en.wiktionary geprüft, Liste in `.vibe/recherche-kapitel-1.md`):**
-Iānuārius, Iānus, Februārius, februa (Pl. von februum), Mārtius, Mārs (Mārtis), Aprīlis, aperīre, Maius, Maia,
+Iānuārius, Iānus, Februārius, Februa (Fest), februa (Pl. von februum, Reinigungsmittel), Mārtius, Mārs (Mārtis), Aprīlis, aperīre, Maius, Maia,
 Iūnius, Iūnō, Iūlius, Quīntīlis, Sextīlis, Augustus, September, Octōber, November, December, septem, octō, novem,
 decem, mēnsis, annus, diēs, lūna, Mercurius (Mercuriī), Iuppiter (Iovis), Venus (Veneris), Sāturnus (Sāturnī), sōl
 (sōlis), ab urbe conditā (*conditā* kurzes i!), urbs, kalendae, Augusta Trēverōrum, Trēverī, porta, niger/nigra,
@@ -109,13 +110,17 @@ schreiben.“
 ## Figures
 
 - **Fundbuch** (wachsendes Bild): `src/images/fundbuch-<seite>.svg`, erzeugt von `npm run fundbuch`
-  (`scripts/fundbuch.ts`) aus `fundbuch/funde.yaml`. Ein Fund: `{ id, seite, spur, latein, herkunft }`; `seite` ist die
-  Seiten-Id. Das Bild zeigt die neuen Funde der Seite und „Funde bisher: n“. Nie von Hand ändern.
+  (`scripts/fundbuch.ts`) aus `fundbuch/funde.yaml`. Ein Fund: `{ id, seite, spur, latein }`; `seite` ist die
+  Seiten-Id; die Reihenfolge der Fundbuch-Seiten folgt `src/app.yaml` und den `chapter.yaml`. Das Bild zeigt nur
+  Spur → lateinisches Wort (nie die Herkunft, damit es keine Übung löst) und „Neu: n · Funde insgesamt: m“.
+  Nie von Hand ändern. Im Abschnitt `fundbuch` steht ein Satz davor, was das Fundbuch ist.
 - **Erklärbilder** (eigenes SVG je Seite): Monatsband (`monatsband.svg`), Schatzkarte Trier, Amphitheater-Zeichnung,
   Wochentags-Tabellen (Block `table`, höchstens 2 Spalten), Zeitleiste (`timeline`).
 - **Szenen**: Mia und Jonas nach `references/story-characters.svg` der Skill `lernapps-exercise-patterns` (Kopf, runder
-  Körper, Umrisse). Mia = Figur „kind-a“ (braun, rot), Jonas = „kind-b“ (Locken, Brille, blau). Wörter stehen im
-  Seitentext, nicht im Bild.
+  Körper, Umrisse). Mia = Figur „kind-a“ (braun, rot), Jonas = „kind-b“ (Locken, Brille, blau). Was die Kinder sagen,
+  steht im Seitentext, nicht im Bild (Aufschriften wie auf einem Kalender sind erlaubt). Nachweis:
+  „Eigene Zeichnung, verändert nach der Figurenvorlage story-characters.svg aus dem Paket @lernapps/tooling
+  (Figuren der Französisch-App von lernapps.net, CC BY 4.0)“.
 - SVG: `viewBox` 640 breit, Schrift ≥ 24 (Namen 30), unten ≥ 50 px frei, jede Markierung in einer Legende.
   Farben: Papier #fbf6e9, Linien #7a5a35, Latein kursiv.
 - Fotos: nur nachweislich gemeinfrei (Commons), mit `source` und `licence`. Kein CC BY-SA (Creator). Keine
@@ -151,4 +156,14 @@ Alle Quellen geöffnet am 30.11.2026, Details und Adressen in `.vibe/recherche-k
 
 ## Rules learned from mistakes
 
-None yet.
+- Eine Zuordnung, deren rechte Seite wie die linke klingt („vom Zahlwort octō“ ↔ Oktober), verrät sich: nach der
+  *Art* zuordnen lassen (Gott, Herrscher, Zahlwort, unsicher). (Lernenden-Check Musterseite)
+- Eine Notiz im `vocabulary`-Block darf die Antwort einer Übung nicht wörtlich enthalten („Herkunft unsicher“ bei
+  Aprīlis); ein `hint`, der auf so eine Notiz zeigt, lässt nur abschreiben. (Lernenden-Check Musterseite)
+- Nie „jeder/alle“ versprechen, wo es Ausnahmen gibt: Februar (Fest *Februa*), April (unsicher), Mai/Juni (umstritten)
+  passen nicht in „Gott, Herrscher, Zahl“. (fachliche Prüfung Musterseite)
+- *februa* (klein) = Reinigungsmittel, *Februa* (groß) = das Fest; 153 v. Chr. = Amtsantritt der Konsuln am
+  1. Januar, keine Kalenderreform. (fachliche Prüfung Musterseite)
+- Erst mit bekannten Dingen einsteigen (Mars aus der Götter-Wiederholung), Neues (Janus) in den Wörtern geben.
+  (Lernenden-Check Musterseite)
+- Keine Frage in eine Bildunterschrift, die kein Feld prüft. (Lernenden-Check Musterseite)
