@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: die wichtigsten römischen Götter und die wichtigsten Orte der Stadt Rom."
+recap: [latein/roemische-goetter, latein/stadt-rom]
+blocks:
+  - type: section
+    id: einstieg
+    title: Das Fundbuch ist noch leer
+    blocks:
+      - type: figure
+        image: images/szene-fundbuch.svg
+        alt: Mia und Jonas stehen an einem Tisch. Darauf liegt ein aufgeschlagenes, leeres Notizbuch.
+        caption: Mia und Jonas sind erfunden. Ihr Fundbuch ist noch leer.
+        source: "Eigene Zeichnung, verändert nach der Figurenvorlage story-characters.svg aus dem Paket @lernapps/tooling (Figuren der Französisch-App von lernapps.net, CC BY 4.0)"
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Mia und Jonas wohnen in Trier und lernen Latein. Sie wollen herausfinden, wo die Römer bis heute Spuren
+          hinterlassen haben. Jeden Fund schreiben sie in ein Fundbuch. Für die Suche brauchst du zwei Dinge, die du
+          schon kennst. Prüfe kurz im Kopf, ob du sie noch weißt.
+  - type: section
+    id: erklaerung
+    title: Götter und Orte
+    blocks:
+      - type: text
+        text: |
+          **Griechische und römische Götter:** Ich kann die wichtigsten griechischen und römischen Götter mit ihren
+          Aufgaben und Kennzeichen nennen, zum Beispiel Jupiter und Zeus. Hier brauchst du vor allem die römischen:
+      - type: table
+        caption: Römische Götter und ihre Aufgaben
+        header: [Gott, Aufgabe]
+        rows:
+          - [Jupiter, Göttervater und Gott des Himmels]
+          - [Juno, Frau des Jupiter und Göttin der Ehe]
+          - [Mars, Gott des Krieges]
+          - [Merkur, Götterbote und Gott der Händler]
+          - [Venus, Göttin der Liebe]
+          - [Saturn, alter Gott der Aussaat]
+      - type: text
+        text: |
+          **Stadt Rom:** Ich kann wichtige Orte der Stadt Rom wie Forum, Kapitol, Kolosseum und Circus Maximus nennen
+          und ihre Aufgabe erklären. Auf dem Forum trafen
+          sich die Römer zum Handeln und für die Politik. Auf dem Kapitol stand der Tempel des Jupiter. Im Kolosseum,
+          einem Amphitheater, sahen die Menschen Gladiatoren kämpfen. Im Circus Maximus fuhren Wagen um die Wette.
+  - type: section
+    id: uebung
+    title: Kurz geprüft
+    blocks:
+      - type: single-choice
+        id: wdh-kolosseum
+        text: Was sahen die Menschen im Kolosseum?
+        options:
+          - text: Wagenrennen
+            correct: false
+            info: Wagenrennen fanden im Circus Maximus statt, auf einer langen Rennbahn.
+          - text: Gladiatorenkämpfe
+            correct: true
+            info: Das Kolosseum ist ein Amphitheater. Rundherum saßen die Zuschauer.
+          - text: Reden der Politiker
+            correct: false
+            info: Reden hielt man auf dem Forum, dem Platz für Handel und Politik.
+        explanation: Das Kolosseum ist das bekannteste Amphitheater. Solche Bauten gab es im ganzen Römischen Reich – auch in Trier.

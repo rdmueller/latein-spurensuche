@@ -332,14 +332,15 @@ geprüft; eine richtige, nicht gelistete Schreibweise zählt als falsch (die Sei
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite monatsnamen bauen: Fundbuch-Skript (fundbuch/funde.yaml → src/images/fundbuch-*.svg), Monatsband-SVG, Szene, 4+ Übungen; zeigt die Herkunft aller 12 Monatsnamen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Wiederholungsseite das-brauchst-du (recap: latein/roemische-goetter, latein/stadt-rom) mit Szene und höchstens 2 Übungen
-- [ ] Seite bauten-in-trier: Schatzkarte-SVG, drei Commons-Fotos mit Nachweis, Fundbuch-Seite, 4+ Übungen; zeigt Porta Nigra, Kaiserthermen, Amphitheater und ihr lateinisches Wort
-- [ ] Seite namen-im-alltag: Szene im Laden, Fundbuch-Seite, 4+ Übungen; zeigt belegte lateinische Markennamen und Lego als Gegenbeispiel
-- [ ] Seite wochentage: Tabellen Latein→Französisch und Deutsch, Fundbuch-Seite, 4+ Übungen; zeigt romanische vs. germanische Herkunft
-- [ ] Seite jahre-zaehlen: Zeitleiste aus src/data/ereignisse.yaml, generated-Umrechnung a. u. c., Fundbuch-Bilanz, 4+ Übungen; zeigt Caesars Reform, 1582 und die nachantike Zählung n. Chr.
+      Creator: Musterseite Monatsnamen: Ja, freigegeben – die übrigen Seiten nach diesem Muster. Wochentage mit Beleg und ehrlich bei Dienstag; Firmennamen nur Text; Jahre umrechnen mit einer Rechenaufgabe, festen Zeitpunkten, kein Jahr 0.
+- [x] Wiederholungsseite das-brauchst-du (recap: latein/roemische-goetter, latein/stadt-rom) mit Szene und höchstens 2 Übungen
+- [x] Seite bauten-in-trier: Schatzkarte-SVG, drei Commons-Fotos mit Nachweis, Fundbuch-Seite, 4+ Übungen; zeigt Porta Nigra, Kaiserthermen, Amphitheater und ihr lateinisches Wort
+- [x] Seite namen-im-alltag: Szene im Laden, Fundbuch-Seite, 4+ Übungen; zeigt belegte lateinische Markennamen und Lego als Gegenbeispiel
+- [x] Seite wochentage: Tabellen Latein→Französisch und Deutsch, Fundbuch-Seite, 4+ Übungen; zeigt romanische vs. germanische Herkunft
+- [x] Seite jahre-zaehlen: Zeitleiste aus src/data/ereignisse.yaml, generated-Umrechnung a. u. c., Fundbuch-Bilanz, 4+ Übungen; zeigt Caesars Reform, 1582 und die nachantike Zählung n. Chr.
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

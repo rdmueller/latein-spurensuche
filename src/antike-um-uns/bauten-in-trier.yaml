@@ -1,0 +1,172 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Bauten in Trier
+description: "Römische Bauten in Trier erkennen und auf ihr Vorbild und ihr lateinisches Wort zurückführen: Porta Nigra, Kaiserthermen, Amphitheater."
+competencies: [antike-im-alltag]
+blocks:
+  - type: section
+    id: einstieg
+    title: Am alten Tor
+    blocks:
+      - type: text
+        text: |
+          Die Schatzsuche beginnt mitten in Trier. Mia und Jonas stehen vor diesem riesigen dunklen Bau. Heute fahren
+          Busse daran vorbei. Am Ende der Seite kannst du drei römische Bauten in Trier erkennen und sagen, welches
+          lateinische Wort in ihrem Namen steckt.
+      - type: figure
+        image: images/porta-nigra.jpg
+        alt: Ein großes, dunkles Steingebäude mit vielen Bogenfenstern in drei Stockwerken und zwei Durchgängen im Erdgeschoss.
+        caption: Ein Bau aus der Römerzeit in Trier. Schau auf das Erdgeschoss.
+        source: "Berthold Werner, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Trier_Porta_Nigra_BW_3.JPG"
+        licence: gemeinfrei
+      - type: single-choice
+        id: bau-einstieg-zweck
+        text: Wozu diente dieser Bau zur Zeit der Römer? Achte auf die zwei Durchgänge unten.
+        options:
+          - text: Es war ein Tempel für die Götter.
+            correct: false
+            info: Ein Tempel hat meist Säulen vorn und einen Raum für das Götterbild, keine Durchfahrten.
+          - text: Es war ein Wohnhaus für viele Familien.
+            correct: false
+            info: Wohnhäuser hatten keine großen Durchgänge, durch die Wagen fahren konnten.
+          - text: Es war ein Tor in der Stadtmauer.
+            correct: true
+            info: Durch die zwei Durchgänge fuhren Wagen in die Stadt hinein und hinaus.
+        explanation: Die Erklärung verrät dir gleich, wie das Tor heißt und was sein Name bedeutet.
+  - type: section
+    id: erklaerung
+    title: Die Römerstadt Trier
+    blocks:
+      - type: text
+        text: |
+          Trier ist eine Römerstadt. Um 17 v. Chr. entstand sie und hieß *Augusta Trēverōrum*: die Stadt des Augustus
+          bei den Treverern. Augustus war der erste römische Kaiser, die Treverer waren ein Volk, das hier lebte.
+          Später wohnten in Trier sogar römische Kaiser. Auf der Schatzkarte siehst du, wo die römischen Bauten liegen.
+      - type: figure
+        image: images/schatzkarte-trier.svg
+        alt: Schatzkarte der Römerstadt Trier. Links fließt die Mosel, eine Brücke führt hinüber. Punkt 1 Porta Nigra liegt im Norden, Punkt 2 Kaiserthermen im Südosten, Punkt 3 Amphitheater ganz im Osten.
+        caption: Die Schatzkarte. Die roten Punkte sind die drei Fundorte dieser Seite.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Fundort 1 ist das Tor aus der Einstiegsaufgabe. Die Römer bauten es ab 170 n. Chr. als Tor in der Stadtmauer.
+          Heute heißt es **Porta Nigra**. *Porta* ist lateinisch und heißt „Tor“, *nigra* heißt „schwarz“. Die Steine
+          sind mit der Zeit dunkel geworden.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein lateinischer Name heißt nicht immer, dass schon die Römer ihn benutzt haben. Den Namen Porta Nigra
+              gaben dem Tor erst die Menschen im Mittelalter, rund 1000 Jahre später.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: |
+          So sprichst du die Wörter: th wie t, ae wie „ai“. Ein Strich über einem Vokal heißt Längenstrich: Sprich den
+          Vokal lang. *Amphitheātrum* hat die Betonung auf dem langen ā.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: thermae
+            source: die Thermen, große warme Bäder
+            note: Mehrzahl
+          - target: amphitheātrum
+            source: das Amphitheater
+            note: Ein Theater mit Sitzreihen rundherum. Das Wort kommt aus dem Griechischen.
+          - target: porta
+            source: das Tor
+          - target: nigra
+            source: schwarz
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: bau-zweck-zuordnen
+        text: Wozu dienten die Bauten? Ordne jedem Bau seinen Zweck zu.
+        pairs:
+          - left: Porta Nigra
+            right: Tor in der Stadtmauer
+          - left: Kaiserthermen
+            right: großes Bad
+          - left: Amphitheater
+            right: Gladiatorenkämpfe ansehen
+        distractors:
+          - Wagenrennen fahren
+        explanation: "Die Namen verraten den Zweck: porta ist das Tor, thermae sind warme Bäder, im amphitheātrum sah man Kämpfe. Wagenrennen fuhr man im Circus."
+      - type: single-choice
+        id: bau-vorbild-rom
+        text: Das Amphitheater in Trier hatte ein berühmtes Vorbild in Rom. Welches?
+        material:
+          - type: figure
+            image: images/amphitheater.svg
+            alt: Zeichnung eines Amphitheaters von oben. In der Mitte eine ovale Kampffläche, rundherum ansteigende Sitzreihen.
+            caption: So sieht ein Amphitheater von oben aus.
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+        options:
+          - text: das Forum
+            correct: false
+            info: Das Forum war ein Platz für Handel und Politik, ohne Sitzreihen rundherum.
+          - text: der Circus Maximus
+            correct: false
+            info: Der Circus Maximus war eine lange Rennbahn für Wagen, kein Oval mit Kampffläche.
+          - text: das Kapitol
+            correct: false
+            info: Das Kapitol ist ein Hügel in Rom, auf dem der Tempel des Jupiter stand.
+          - text: das Kolosseum
+            correct: true
+            info: Das Kolosseum ist das größte Amphitheater Roms, oval mit Sitzreihen rundherum.
+        explanation: "Das Amphitheater in Trier entstand im 2. Jahrhundert n. Chr. Bis zu 18 000 Menschen fanden darin Platz."
+      - type: language-task
+        id: bau-wort-schreiben
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok, case: ok }
+        task: "Welches lateinische Wort steckt im Namen? Schreibe es auf. Längenstriche musst du nicht schreiben."
+        items:
+          - cue: Kaiserthermen
+            target: thermae
+            mistakes:
+              - answer: Thermen
+                message: Das ist das deutsche Wort. Auf Latein endet es auf -ae.
+          - cue: Amphitheater
+            target: amphitheātrum
+            mistakes:
+              - answer: Amphitheater
+                message: Das ist das deutsche Wort. Auf Latein endet es auf -um.
+        explanation: In den Kaiserthermen stecken die thermae, im Amphitheater das amphitheātrum.
+      - type: true-false
+        id: bau-thermen-fertig
+        text: Die Kaiserthermen wurden als Bad fertig gebaut und von den Römern zum Baden benutzt.
+        answer: false
+        hint: Lies den Text unter dem Foto der Kaiserthermen genau.
+        material:
+          - type: figure
+            image: images/kaiserthermen.jpg
+            alt: Hohe Mauerreste aus Ziegeln und Stein mit großen Bogenfenstern, davor eine Wiese.
+            caption: "Die Kaiserthermen in Trier. Die Römer begannen um 300 n. Chr., sie als riesiges Bad zu bauen. Fertig als Bad wurden sie nie: Später machte man eine Kaserne für Soldaten daraus."
+            source: "Berthold Werner, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Trier_Kaiserthermen_BW_1.JPG"
+            licence: gemeinfrei
+        explanation: "Die Kaiserthermen sollten ein Bad werden, wurden aber nie als Bad fertig. Ein Name zeigt, was geplant war – nicht immer, was daraus wurde."
+  - type: section
+    id: fundbuch
+    title: Das Fundbuch
+    blocks:
+      - type: text
+        text: |
+          Mia und Jonas tragen die Funde dieser Seite ins Fundbuch ein: links, was sie heute sehen, rechts das
+          lateinische Wort dahinter.
+      - type: figure
+        image: images/fundbuch-bauten-in-trier.svg
+        alt: "Fundbuch, Seite 1, mit vier Funden: Trier – Augusta Trēverōrum, Porta Nigra – porta, Kaiserthermen – thermae, Amphitheater – amphitheātrum."
+        caption: Die ersten vier Funde der Schatzsuche.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Auf dem Heimweg kaufen Mia und Jonas noch ein. Jonas staunt: „Da stehen ja auch lateinische Namen im Regal!“

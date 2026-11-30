@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Antike um uns herum
 summary: Römische Bauten in Trier, lateinische Namen im Alltag und unser Kalender – Spuren der Antike, die du jeden Tag siehst.
-pages: [monatsnamen]
+pages: [das-brauchst-du, bauten-in-trier, namen-im-alltag, monatsnamen, wochentage, jahre-zaehlen]

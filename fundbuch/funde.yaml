@@ -13,3 +13,18 @@
 - { id: oktober, seite: monatsnamen, spur: Oktober, latein: Octōber }
 - { id: november, seite: monatsnamen, spur: November, latein: November }
 - { id: dezember, seite: monatsnamen, spur: Dezember, latein: December }
+- { id: trier, seite: bauten-in-trier, spur: Trier, latein: Augusta Trēverōrum }
+- { id: porta-nigra, seite: bauten-in-trier, spur: Porta Nigra, latein: porta }
+- { id: kaiserthermen, seite: bauten-in-trier, spur: Kaiserthermen, latein: thermae }
+- { id: amphitheater, seite: bauten-in-trier, spur: Amphitheater, latein: amphitheātrum }
+- { id: audi, seite: namen-im-alltag, spur: Audi, latein: audī }
+- { id: nivea, seite: namen-im-alltag, spur: Nivea, latein: nivea }
+- { id: volvo, seite: namen-im-alltag, spur: Volvo, latein: volvō }
+- { id: asics, seite: namen-im-alltag, spur: ASICS, latein: anima sāna in corpore sānō }
+- { id: lundi, seite: wochentage, spur: lundi, latein: diēs Lūnae }
+- { id: jeudi, seite: wochentage, spur: jeudi, latein: diēs Iovis }
+- { id: montag, seite: wochentage, spur: Montag, latein: diēs Lūnae }
+- { id: sonntag, seite: wochentage, spur: Sonntag, latein: diēs Sōlis }
+- { id: auc, seite: jahre-zaehlen, spur: a. u. c., latein: ab urbe conditā }
+- { id: julianisch, seite: jahre-zaehlen, spur: julianischer Kalender, latein: Iūlius }
+- { id: kalender, seite: jahre-zaehlen, spur: Kalender, latein: kalendae }

@@ -1,0 +1,163 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wochentage
+description: "Woher die Namen der Wochentage kommen: im Französischen direkt aus dem Latein, im Deutschen oft über germanische Götter."
+competencies: [kalender-und-zeitrechnung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Brief aus Frankreich
+    blocks:
+      - type: figure
+        image: images/szene-brief.svg
+        alt: Mia und Jonas an einem Tisch mit einem Brief und einem Briefumschlag.
+        caption: Mia und Jonas sind erfunden – ebenso Camille, ihre Austauschschülerin aus Frankreich.
+        source: "Eigene Zeichnung, verändert nach der Figurenvorlage story-characters.svg aus dem Paket @lernapps/tooling (Figuren der Französisch-App von lernapps.net, CC BY 4.0)"
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Camille schreibt: „Ich komme am *lundi* zu euch!“ Jonas lernt kein Französisch, aber er hat eine Idee.
+          Am Ende dieser Seite kannst du erklären, woher die Namen der Wochentage kommen – auf Französisch und auf
+          Deutsch.
+      - type: single-choice
+        id: tag-einstieg-lundi
+        text: An welchen Himmelskörper erinnert dich das Wort lundi?
+        options:
+          - text: an die Sonne
+            correct: false
+            info: Die Sonne heißt auf Latein sōl. Das klingt nicht wie lundi.
+          - text: an den Mars
+            correct: false
+            info: Mars steckt in einem anderen Tag. Hör auf den Anfang von lundi.
+          - text: an den Mond
+            correct: true
+            info: Der Mond heißt auf Latein lūna. Das steckt in lundi.
+        explanation: Lundi ist der Montag. Warum, zeigt die Erklärung.
+  - type: section
+    id: erklaerung
+    title: Himmelskörper und germanische Götter
+    blocks:
+      - type: text
+        text: |
+          Die Römer benannten die sieben Tage der Woche nach Himmelskörpern. Die meisten tragen die Namen von Göttern:
+          Mond, Mars, Merkur, Jupiter, Venus, Saturn und Sonne. Der Montag hieß *diēs Lūnae*, der Tag des Mondes. Daraus
+          wurde im Französischen *lundi*. Der Donnerstag hieß *diēs Iovis*, der Tag des Jupiter. Daraus wurde *jeudi*.
+
+          Das Deutsche kommt nicht aus dem Latein. Die Germanen übersetzten die römischen Namen oder setzten eigene
+          Götter ein, die den römischen ähnlich waren. Statt Jupiter nahmen sie Donar, ihren Gott des Donners.
+      - type: table
+        caption: Woher die deutschen Namen kommen
+        header: [Tag, Herkunft]
+        rows:
+          - [Montag, "Tag des Mondes, übersetzt aus diēs Lūnae"]
+          - [Dienstag, "ein germanischer Gott (Tiu oder Thingsus), den man mit Mars verglich; Genaues ist unsicher"]
+          - [Mittwoch, "Mitte der Woche, kein Gott"]
+          - [Donnerstag, "der germanische Gott Donar, den man mit Jupiter verglich"]
+          - [Freitag, "die germanische Göttin Frija, die man mit Venus verglich"]
+          - [Samstag, "vom Sabbat, dem Ruhetag im Judentum"]
+          - [Sonntag, "Tag der Sonne, übersetzt aus diēs Sōlis"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Französisch und Italienisch stammen vom Latein ab. Ihre Wochentage kommen direkt aus dem Latein. Bei
+              den deutschen Namen stecken oft germanische Götter dahinter – sie sind kein lateinischer Fund.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: |
+          So sprichst du die Wörter: c wie k, v wie w. Ein Strich über einem Vokal heißt Längenstrich: Sprich den Vokal
+          lang. *Diēs Mārtis* heißt „Tag des Mars“: Der Name steht in einer Form, die „des“ ausdrückt.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: diēs
+            source: der Tag
+          - target: Mārs
+            source: Mars, der Gott des Krieges
+            forms: [Mārtis]
+          - target: Mercurius
+            source: Merkur, der Götterbote
+            forms: [Mercuriī]
+          - target: Venus
+            source: Venus, die Göttin der Liebe
+            forms: [Veneris]
+          - target: Sāturnus
+            source: Saturn, der Gott der Aussaat
+            forms: [Sāturnī]
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: language-task
+        id: tag-lateinisch-schreiben
+        languages: { source: de, target: la }
+        mode: gap
+        form: { accents: ok, case: ok }
+        task: "Wie hieß der Tag auf Latein? Fülle die Lücke. Längenstriche musst du nicht schreiben."
+        items:
+          - source: Sonntag
+            target: "diēs [Sōlis]"
+            mistakes:
+              - answer: Sōl
+                message: Fast. „Tag der Sonne“ heißt diēs Sōlis, mit -is am Ende.
+          - source: Montag
+            target: "diēs [Lūnae]"
+            mistakes:
+              - answer: Lūna
+                message: Fast. „Tag des Mondes“ heißt diēs Lūnae, mit -ae am Ende.
+        explanation: Der Sonntag ist der diēs Sōlis, der Montag der diēs Lūnae. Das Deutsche hat beide Namen übersetzt.
+      - type: matching
+        id: tag-franzoesisch-zuordnen
+        text: Aus welchem lateinischen Namen ist der französische Wochentag entstanden? Ordne zu.
+        pairs:
+          - left: mardi
+            right: diēs Mārtis
+          - left: mercredi
+            right: diēs Mercuriī
+          - left: vendredi
+            right: diēs Veneris
+        distractors:
+          - diēs Sāturnī
+        explanation: "Mardi kommt von Mars, mercredi von Merkur, vendredi von Venus. Diēs Sāturnī wurde im Französischen nicht zu einem Tagesnamen: Samedi kommt vom Sabbat."
+      - type: true-false
+        id: tag-samstag-saturn
+        text: Im deutschen Wort Samstag steckt der römische Gott Saturn.
+        answer: false
+        hint: Schau in der Tabelle nach, woher der Samstag kommt.
+        explanation: "Samstag kommt vom Sabbat, dem Ruhetag im Judentum. Saturn klingt nur ähnlich."
+      - type: single-choice
+        id: tag-saturday
+        text: Auf Englisch heißt der Samstag Saturday. Wessen Tag ist das?
+        options:
+          - text: der Tag der Sonne
+            correct: false
+            info: Die Sonne steckt im Englischen in Sunday, dem Sonntag.
+          - text: der Tag des Sabbats
+            correct: false
+            info: Vom Sabbat kommt der deutsche Samstag, nicht das englische Wort.
+          - text: der Tag des Saturn
+            correct: true
+            info: In Saturday steckt Saturn, wie in diēs Sāturnī.
+        explanation: Das Englische hat hier den römischen Gott behalten. Im Deutschen steckt dagegen der Sabbat im Samstag – derselbe Tag, zwei verschiedene Wege.
+  - type: section
+    id: fundbuch
+    title: Das Fundbuch
+    blocks:
+      - type: text
+        text: |
+          Nur echte lateinische Funde kommen ins Fundbuch. Donnerstag und Freitag gehören nicht dazu, denn in ihnen
+          stecken germanische Götter.
+      - type: figure
+        image: images/fundbuch-wochentage.svg
+        alt: "Fundbuch, Seite 4, mit vier Funden: lundi – diēs Lūnae, jeudi – diēs Iovis, Montag – diēs Lūnae, Sonntag – diēs Sōlis."
+        caption: Vier neue Funde aus dem Brief und der Woche.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Camille schreibt noch: „Trier ist über 2000 Jahre alt!“ Jonas fragt sich: Wie haben die Römer eigentlich
+          ihre Jahre gezählt?

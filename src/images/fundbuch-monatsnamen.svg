@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 790" font-family="sans-serif" fill="#2b2118" role="img">
-  <title>Fundbuch, Seite 1: 12 neue Funde, 12 Funde insgesamt</title>
+  <title>Fundbuch, Seite 3: 12 neue Funde, 20 Funde insgesamt</title>
   <rect x="8" y="8" width="624" height="724" rx="16" fill="#fbf6e9" stroke="#7a5a35" stroke-width="4"/>
-  <text x="40" y="58" font-size="30" font-weight="bold">Fundbuch · Seite 1</text>
+  <text x="40" y="58" font-size="30" font-weight="bold">Fundbuch · Seite 3</text>
   <text x="40" y="108" font-size="24" font-weight="bold">Spur heute</text>
   <text x="300" y="108" font-size="24" font-weight="bold">lateinisches Wort</text>
   <line x1="40" y1="122" x2="600" y2="122" stroke="#7a5a35" stroke-width="2"/>
@@ -41,5 +41,5 @@
   <text x="40" y="650" font-size="24">Dezember</text>
   <text x="300" y="650" font-size="24" font-style="italic">December</text>
   <line x1="40" y1="662" x2="600" y2="662" stroke="#d8c9a8" stroke-width="1"/>
-  <text x="40" y="710" font-size="24">Neu: 12 · Funde insgesamt: 12</text>
+  <text x="40" y="710" font-size="24">Neu: 12 · Funde insgesamt: 20</text>
 </svg>
