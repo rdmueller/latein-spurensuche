@@ -38,14 +38,26 @@ Später (erst nach Go des Creators, als `increment/7-8` und `increment/9-10`):
 Nicht in dieser App: Wortbildung (latein-wortbaum), Mythen in Kunst und Film, Geschichte bis zur Spätantike,
 römische Zahlen (latein-familie-in-rom).
 
-Übungs-Ids je Seite stehen in der Seitendatei; jede Id beginnt mit dem Kürzel der Seite (`monat-`, `bau-`, `name-`,
-`tag-`, `jahr-`).
+Übungen wie gebaut (Id-Kürzel je Seite: `wdh-`, `bau-`, `name-`, `monat-`, `tag-`, `jahr-`):
+
+| Seite | Einstieg | Übungen (leicht → schwer) | Funde |
+|---|---|---|---|
+| `das-brauchst-du` | – | `wdh-kolosseum` (single-choice) | – |
+| `bauten-in-trier` | `bau-einstieg-zweck` | `bau-zweck-zuordnen` (matching), `bau-vorbild-rom` (single-choice mit Amphitheater-Zeichnung), `bau-wort-schreiben` (write), `bau-thermen-fertig` (true-false mit Foto) | 4 |
+| `namen-im-alltag` | `name-einstieg-audi` | `name-bedeutung-zuordnen` (matching), `name-wort-schreiben` (gap), `name-asics-bedeutung` (single-choice), `name-lego-latein` (true-false mit Beleg-Text) | 4 |
+| `monatsnamen` | `monat-einstieg-vermutung` | `monat-herkunft-zuordnen` (matching nach Art), `monat-wort-schreiben` (write), `monat-oktober-platz` (true-false), `monat-sextilis-heute` (single-choice) | 12 |
+| `wochentage` | `tag-einstieg-lundi` | `tag-lateinisch-schreiben` (gap), `tag-franzoesisch-zuordnen` (matching), `tag-samstag-saturn` (true-false), `tag-saturday` (single-choice) | 4 |
+| `jahre-zaehlen` | `jahr-einstieg-konsuln` | `jahr-begriffe-zuordnen` (matching), `jahr-alltag-auc` (true-false), `jahr-1582-warum` (single-choice), `jahr-auc-umrechnen` (generated aus `src/data/jahre.yaml`) | 3 |
+
+Daten: `src/data/ereignisse.yaml` (Zeitleiste auf `jahre-zaehlen`), `src/data/jahre.yaml` (feste Zeitpunkte für die
+Rechenaufgabe: `anlass`, `jahr`, `auc` = jahr + 753).
 
 ## Content structure
 
 Eine Inhaltsseite hat diese Abschnitte, Ids auf allen Seiten gleich, Titel passend zur Seite:
 
-1. `einstieg` – Szene mit Mia und Jonas (Bild) und eine leichte Einstiegsaufgabe, bevor etwas erklärt wird. Der
+1. `einstieg` – Szene mit Mia und Jonas (Bild; auf `bauten-in-trier` das Foto der Porta Nigra, auf `jahre-zaehlen`
+   nur Text, die Szene steht dort beim Rückblick) und eine leichte Einstiegsaufgabe, bevor etwas erklärt wird. Der
    Einstieg verrät die Antwort der Einstiegsaufgabe nicht.
 2. `erklaerung` – kurze Erklärung mit dem Bild der Seite (Monatsband, Schatzkarte, Tabelle, Zeitleiste); ein
    Merke-Kasten nur, wo eine Fehlvorstellung droht.
@@ -62,8 +74,10 @@ Text, eine Szene und höchstens 2 Übungen.
 - Mia, 11 Jahre, kurze braune Haare, rote Jacke. Jonas, 12 Jahre, schwarze Locken, Brille, blaue Jacke mit Rucksack.
   Beide wohnen heute in Trier und lernen seit diesem Jahr Latein.
 - Anliegen: Sie suchen in Trier und im Alltag Spuren der Römer und schreiben jeden Fund ins Fundbuch.
-- Kapitel 1: 0 bekommen das leere Fundbuch → 1 Römerbauten in Trier → 2 Namen im Supermarkt → 3 Kalender im
-  Klassenzimmer → 4 Brief an eine Austauschschülerin (Wochentage) → 5 Jahreszahlen, Rückblick.
+- Camille: erfundene Austauschschülerin aus Frankreich, kommt nur als Briefschreiberin vor (Wochentage, Jahre).
+- Kapitel 1: 0 das leere Fundbuch (Mia und Jonas mit Alter vorgestellt) → 1 Römerbauten in Trier → 2 Namen im Laden
+  → 3 Kalender im Klassenzimmer → 4 Brief von Camille (Wochentage) → 5 Jahreszahlen, Rückblick mit vollem Fundbuch
+  (27 Funde). Szenen: `szene-fundbuch`, `szene-laden`, `szene-kalender`, `szene-brief`, `szene-ende`.
 
 ## Terminology
 
