@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 790" font-family="sans-serif" fill="#2b2118" role="img">
+  <title>Fundbuch, Seite 1: 12 neue Funde, 12 Funde insgesamt</title>
+  <rect x="8" y="8" width="624" height="724" rx="16" fill="#fbf6e9" stroke="#7a5a35" stroke-width="4"/>
+  <text x="40" y="58" font-size="30" font-weight="bold">Fundbuch · Seite 1</text>
+  <text x="40" y="108" font-size="24" font-weight="bold">Spur heute</text>
+  <text x="300" y="108" font-size="24" font-weight="bold">lateinisches Wort</text>
+  <line x1="40" y1="122" x2="600" y2="122" stroke="#7a5a35" stroke-width="2"/>
+  <text x="40" y="166" font-size="24">Januar</text>
+  <text x="300" y="166" font-size="24" font-style="italic">Iānuārius</text>
+  <line x1="40" y1="178" x2="600" y2="178" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="210" font-size="24">Februar</text>
+  <text x="300" y="210" font-size="24" font-style="italic">Februārius</text>
+  <line x1="40" y1="222" x2="600" y2="222" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="254" font-size="24">März</text>
+  <text x="300" y="254" font-size="24" font-style="italic">Mārtius</text>
+  <line x1="40" y1="266" x2="600" y2="266" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="298" font-size="24">April</text>
+  <text x="300" y="298" font-size="24" font-style="italic">Aprīlis</text>
+  <line x1="40" y1="310" x2="600" y2="310" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="342" font-size="24">Mai</text>
+  <text x="300" y="342" font-size="24" font-style="italic">Maius</text>
+  <line x1="40" y1="354" x2="600" y2="354" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="386" font-size="24">Juni</text>
+  <text x="300" y="386" font-size="24" font-style="italic">Iūnius</text>
+  <line x1="40" y1="398" x2="600" y2="398" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="430" font-size="24">Juli</text>
+  <text x="300" y="430" font-size="24" font-style="italic">Iūlius</text>
+  <line x1="40" y1="442" x2="600" y2="442" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="474" font-size="24">August</text>
+  <text x="300" y="474" font-size="24" font-style="italic">Augustus</text>
+  <line x1="40" y1="486" x2="600" y2="486" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="518" font-size="24">September</text>
+  <text x="300" y="518" font-size="24" font-style="italic">September</text>
+  <line x1="40" y1="530" x2="600" y2="530" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="562" font-size="24">Oktober</text>
+  <text x="300" y="562" font-size="24" font-style="italic">Octōber</text>
+  <line x1="40" y1="574" x2="600" y2="574" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="606" font-size="24">November</text>
+  <text x="300" y="606" font-size="24" font-style="italic">November</text>
+  <line x1="40" y1="618" x2="600" y2="618" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="650" font-size="24">Dezember</text>
+  <text x="300" y="650" font-size="24" font-style="italic">December</text>
+  <line x1="40" y1="662" x2="600" y2="662" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="710" font-size="24">Neu: 12 · Funde insgesamt: 12</text>
+</svg>

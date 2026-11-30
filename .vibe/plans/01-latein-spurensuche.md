@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: latein-spurensuche, first version
@@ -45,6 +45,8 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 - Lehnwörter wie Mauer, Fenster, Wein bleiben in Kapitel 2 (`lehn-und-fremdwoerter`) (guess).
 - Geschichte: zwei erfundene Kinder aus Trier, Mia (11) und Jonas (12), gezeichnet nach der Vorlage (guess).
 - Nur Deutsch (guess). Kein Hören/Sprechen: keine Stimme für Latein.
+- Kein `scope`: keine `open-task`, kein Material des Creators (structure.md, „scope“).
+- Fundbuch zeigt nur Spur → lateinisches Wort, nicht die Herkunft, damit es keine Übung derselben Seite löst (guess).
 - Creator (Freigabe): kein CC-BY-SA-Foto → Amphitheater als eigenes SVG; die zwei gemeinfreien Fotos mit Nachweis.
 - Creator: Marken nur als Text, keine Logos; jede Herleitung mit Beleg im Content-Guide.
 - Creator: Fundbuch nach den Übungen ok; die Erklärung jeder Seite hat ein eigenes Bild (Schatzkarte, Monatsband …).
@@ -321,12 +323,12 @@ geprüft; eine richtige, nicht gelistete Schreibweise zählt als falsch (die Sei
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite monatsnamen bauen: Fundbuch-Skript (fundbuch/funde.yaml → src/images/fundbuch-*.svg), Monatsband-SVG, Szene, 4+ Übungen; zeigt die Herkunft aller 12 Monatsnamen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

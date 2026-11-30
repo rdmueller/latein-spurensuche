@@ -1,0 +1,15 @@
+# Die Funde der Schatzsuche, in der Reihenfolge der Seiten. Nur scripts/fundbuch.ts liest diese Datei.
+# seite: Id der Seite; spur: was man heute sieht; latein: das lateinische Wort mit Längenstrichen.
+# Neue Funde (auch für Kapitel 2 und 3) unten anhängen, dann: npm run fundbuch
+- { id: januar, seite: monatsnamen, spur: Januar, latein: Iānuārius }
+- { id: februar, seite: monatsnamen, spur: Februar, latein: Februārius }
+- { id: maerz, seite: monatsnamen, spur: März, latein: Mārtius }
+- { id: april, seite: monatsnamen, spur: April, latein: Aprīlis }
+- { id: mai, seite: monatsnamen, spur: Mai, latein: Maius }
+- { id: juni, seite: monatsnamen, spur: Juni, latein: Iūnius }
+- { id: juli, seite: monatsnamen, spur: Juli, latein: Iūlius }
+- { id: august, seite: monatsnamen, spur: August, latein: Augustus }
+- { id: september, seite: monatsnamen, spur: September, latein: September }
+- { id: oktober, seite: monatsnamen, spur: Oktober, latein: Octōber }
+- { id: november, seite: monatsnamen, spur: November, latein: November }
+- { id: dezember, seite: monatsnamen, spur: Dezember, latein: December }
