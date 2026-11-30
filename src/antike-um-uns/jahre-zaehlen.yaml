@@ -1,0 +1,149 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Jahre zählen
+description: "Wie die Römer ihre Jahre zählten, was Caesar am Kalender änderte und wie du ein Jahr „ab urbe conditā“ umrechnest."
+competencies: [kalender-und-zeitrechnung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie alt ist Trier?
+    blocks:
+      - type: text
+        text: |
+          Jonas antwortet Camille: „Trier ist über 2000 Jahre alt. Es wurde um 17 v. Chr. gegründet.“ Aber die Römer kannten unser „v. Chr.“ und „n. Chr.“ noch gar nicht. Am Ende dieser Seite kannst du
+          erklären, wie die Römer Jahre angaben, woher unser Kalender kommt, und ein Jahr umrechnen.
+      - type: single-choice
+        id: jahr-einstieg-konsuln
+        text: Was vermutest du? Wie gaben die Römer meistens an, in welchem Jahr etwas geschah?
+        options:
+          - text: Sie schrieben „n. Chr.“ wie wir.
+            correct: false
+            info: Diese Zählung gab es zur Zeit von Caesar und Augustus noch nicht.
+          - text: Sie nannten das Alter der Stadt Trier.
+            correct: false
+            info: Trier war nur eine von vielen Städten im Reich. Das hätte in Rom niemand benutzt.
+          - text: Sie nannten die beiden Konsuln des Jahres.
+            correct: true
+            info: Jedes Jahr gab es zwei neue Konsuln, die höchsten Beamten. Nach ihnen benannte man das Jahr.
+        explanation: Die Erklärung zeigt, welche Zählungen es noch gab.
+  - type: section
+    id: erklaerung
+    title: Jahre zählen und Kalender verbessern
+    blocks:
+      - type: text
+        text: |
+          Die Römer sagten meist: „im Jahr, als X und Y Konsuln waren“. Gelehrte rechneten auch *ab urbe conditā*
+          (abgekürzt a. u. c.), „seit Gründung der Stadt“ Rom. Nach der Überlieferung wurde Rom 753 v. Chr. gegründet. Das große Werk des
+          Geschichtsschreibers Livius über Rom heißt *Ab urbe conditā*. Im Alltag benutzte man diese Zählung aber kaum.
+          Unsere Zählung nach Christi Geburt kam erst viel später.
+
+          Auch unser Kalender stammt von den Römern. Schon das Wort kommt von *kalendae*: So hieß bei den Römern der
+          erste Tag jedes Monats. Caesar gab dem Jahr 365 Tage und alle vier Jahre einen Schalttag. Nach ihm heißt
+          dieser Kalender der julianische. Sein Jahr war aber ein paar Minuten zu lang. Nach vielen Jahrhunderten lag der
+          Kalender mehrere Tage neben den Jahreszeiten. Papst Gregor XIII. ließ darum 1582 zehn Tage ausfallen und
+          strich auf lange Sicht ein paar Schalttage. In Trier galt dieser gregorianische Kalender ab 1583, in den
+          evangelischen Gebieten Deutschlands erst ab 1700. Heute gilt er fast überall.
+      - type: timeline
+        data: ereignisse
+      - type: example
+        title: "Beispiel: ein Jahr umrechnen"
+        blocks:
+          - type: text
+            text: |
+              Im Jahr 47 n. Chr. feierte Rom seinen 800. Geburtstag. Das Jahr 1 v. Chr. war das Jahr 753 seit der
+              Gründung. Direkt danach kommt das Jahr 1 n. Chr. – ein Jahr 0 gibt es nicht. Darum rechnest du für ein
+              Jahr n. Chr.: Jahr + 753.
+          - type: formula
+            formula: "47 + 753 = 800"
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: |
+          So sprichst du die Wörter: c wie k, ae wie „ai“. Ein Strich über einem Vokal heißt Längenstrich: Sprich den
+          Vokal lang. In *conditā* ist das i kurz.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: ab urbe conditā
+            source: seit Gründung der Stadt
+          - target: kalendae
+            source: der erste Tag des Monats
+            note: Mehrzahl
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: jahr-begriffe-zuordnen
+        text: Was bedeutet der Begriff? Ordne zu.
+        pairs:
+          - left: ab urbe conditā
+            right: seit Gründung der Stadt
+          - left: julianischer Kalender
+            right: Kalender nach Caesar
+          - left: gregorianischer Kalender
+            right: Kalender nach Papst Gregor
+          - left: kalendae
+            right: erster Tag des Monats
+        explanation: "Julianisch kommt von Gaius Julius Caesar, gregorianisch von Papst Gregor XIII. Ab urbe conditā zählt ab der Gründung Roms."
+      - type: true-false
+        id: jahr-alltag-auc
+        text: Im Alltag schrieben die Römer ihre Jahre meistens als Jahre „ab urbe conditā“.
+        answer: false
+        hint: Wie benannten die Römer ein Jahr im Alltag?
+        explanation: "Im Alltag nannte man die beiden Konsuln des Jahres. Die Zählung ab der Gründung Roms benutzten vor allem Gelehrte."
+      - type: single-choice
+        id: jahr-1582-warum
+        text: Warum ließ Papst Gregor im Jahr 1582 zehn Tage ausfallen?
+        options:
+          - text: Er wollte, dass Caesars Name aus dem Kalender verschwindet.
+            correct: false
+            info: Den Juli gibt es bis heute. Gregor änderte die Tage, nicht die Monatsnamen.
+          - text: Caesars Jahr war ein wenig zu lang. Der Kalender passte nicht mehr zu den Jahreszeiten.
+            correct: true
+            info: Ein paar Minuten zu viel in jedem Jahr werden in vielen Jahrhunderten zu ganzen Tagen.
+          - text: Im Jahr 1582 hatte man das Schaltjahr vergessen.
+            correct: false
+            info: Vergessen hatte man nichts. Caesars Regel hatte aber auf lange Sicht zu viele Schalttage.
+        explanation: "Darum folgte 1582 auf Donnerstag, den 4. Oktober, gleich Freitag, der 15. Oktober."
+      - type: generated
+        id: jahr-auc-umrechnen
+        given:
+          e: { pick: 1, from: { data: jahre } }
+        task:
+          text: "Im Jahr {{e.jahr}} n. Chr. {{e.anlass}}. Welches Jahr ist das ab urbe conditā, also seit der Gründung Roms? Denk daran: Ein Jahr 0 gibt es nicht."
+        answer: { value: "e.jahr + 753", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.jahr + 754"
+            message: Ein Jahr zu viel. Denk daran, dass es kein Jahr 0 gibt.
+          - value: "753 - e.jahr"
+            message: "Du hast abgezogen. Für ein Jahr n. Chr. zählst du die 753 Jahre vor Christi Geburt dazu."
+          - value: "e.jahr + 752"
+            message: Ein Jahr zu wenig. Für ein Jahr n. Chr. rechnest du genau Jahr + 753.
+        hint: "Schau dir das Beispiel mit dem Jahr 47 an: Jahr + 753."
+        steps:
+          - "Das Jahr 1 v. Chr. war das Jahr 753 seit der Gründung Roms. Danach kommt gleich das Jahr 1 n. Chr."
+          - "Also rechnest du {{e.jahr}} + 753 = {{e.auc}}."
+  - type: section
+    id: fundbuch
+    title: Das Fundbuch
+    blocks:
+      - type: figure
+        image: images/szene-ende.svg
+        alt: Mia und Jonas stehen links und rechts neben ihrem dicken Fundbuch.
+        caption: Mia (links) und Jonas (rechts), erfunden, mit ihrem vollen Fundbuch.
+        source: "Eigene Zeichnung, verändert nach der Figurenvorlage story-characters.svg aus dem Paket @lernapps/tooling (Figuren der Französisch-App von lernapps.net, CC BY 4.0)"
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/fundbuch-jahre-zaehlen.svg
+        alt: "Fundbuch, Seite 5, mit drei Funden: a. u. c. – ab urbe conditā, julianischer Kalender – Iūlius, Kalender – kalendae. Funde insgesamt: 27."
+        caption: Die letzten drei Funde dieses Kapitels.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Geschafft! 27 Funde stehen im Fundbuch: römische Bauten in Trier, lateinische Namen, alle Monate, die
+          Wochentage und unsere Jahreszählung. Du kannst jetzt Spuren der Antike in deinem Alltag entdecken und auf ihr
+          lateinisches Wort zurückführen. Bald geht die Schatzsuche weiter: mit lateinischen Wörtern, die in unsere Sprache gewandert sind.

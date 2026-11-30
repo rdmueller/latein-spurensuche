@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 438" font-family="sans-serif" fill="#2b2118" role="img">
+  <title>Fundbuch, Seite 1: 4 neue Funde, 4 Funde insgesamt</title>
+  <rect x="8" y="8" width="624" height="372" rx="16" fill="#fbf6e9" stroke="#7a5a35" stroke-width="4"/>
+  <text x="40" y="58" font-size="30" font-weight="bold">Fundbuch · Seite 1</text>
+  <text x="40" y="108" font-size="24" font-weight="bold">Spur heute</text>
+  <text x="300" y="108" font-size="24" font-weight="bold">lateinisches Wort</text>
+  <line x1="40" y1="122" x2="600" y2="122" stroke="#7a5a35" stroke-width="2"/>
+  <text x="40" y="166" font-size="24">Trier</text>
+  <text x="300" y="166" font-size="24" font-style="italic">Augusta Trēverōrum</text>
+  <line x1="40" y1="178" x2="600" y2="178" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="210" font-size="24">Porta Nigra</text>
+  <text x="300" y="210" font-size="24" font-style="italic">porta</text>
+  <line x1="40" y1="222" x2="600" y2="222" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="254" font-size="24">Kaiserthermen</text>
+  <text x="300" y="254" font-size="24" font-style="italic">thermae</text>
+  <line x1="40" y1="266" x2="600" y2="266" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="298" font-size="24">Amphitheater</text>
+  <text x="300" y="298" font-size="24" font-style="italic">amphitheātrum</text>
+  <line x1="40" y1="310" x2="600" y2="310" stroke="#d8c9a8" stroke-width="1"/>
+  <text x="40" y="358" font-size="24">Neu: 4 · Funde insgesamt: 4</text>
+</svg>

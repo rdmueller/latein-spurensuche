@@ -1,0 +1,174 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Monatsnamen
+description: "Woher die Namen unserer Monate kommen: von Göttern, von Herrschern, von lateinischen Zahlwörtern – und wo man es nicht sicher weiß."
+competencies: [kalender-und-zeitrechnung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Rätsel im Klassenzimmer
+    blocks:
+      - type: figure
+        image: images/szene-kalender.svg
+        alt: Mia und Jonas stehen im Klassenzimmer vor einem Wandkalender. Oben auf dem Kalender steht „September“.
+        caption: Mia (links) und Jonas (rechts) sind erfunden.
+        source: "Eigene Zeichnung, verändert nach der Figurenvorlage story-characters.svg aus dem Paket @lernapps/tooling (Figuren der Französisch-App von lernapps.net, CC BY 4.0)"
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Mia zeigt auf den Kalender: „Im Lateinunterricht haben wir gelernt: *septem* heißt sieben. Aber der September
+          ist doch der 9. Monat!“ Jonas grübelt. Am Ende dieser Seite kannst du das Rätsel lösen und bei den meisten
+          Monaten sagen, woher ihr Name kommt.
+      - type: single-choice
+        id: monat-einstieg-vermutung
+        text: "Was vermutest du: Warum steckt im September die Zahl sieben?"
+        options:
+          - text: Septem bedeutet eigentlich neun, nicht sieben.
+            correct: false
+            info: Septem heißt wirklich sieben. Die Zahl neun heißt auf Latein novem.
+          - text: Der Name September ist gar nicht lateinisch.
+            correct: false
+            info: September ist ein lateinisches Wort. Die Römer nannten den Monat genau so.
+          - text: Das Jahr der Römer fing früher nicht im Januar an.
+            correct: true
+            info: Genau da liegt die Lösung.
+        explanation: Wie das alte Jahr aussah, zeigt gleich das Monatsband in der Erklärung.
+  - type: section
+    id: erklaerung
+    title: Götter, Herrscher, Zahlen
+    blocks:
+      - type: text
+        text: |
+          Alle unsere Monatsnamen kommen aus dem Latein. Bei den meisten erkennst du eine von drei Arten:
+
+          - **Götter:** Der März heißt auf Latein *Mārtius*, nach Mars, dem Gott des Krieges.
+          - **Herrscher:** Der Juli heißt *Iūlius*, nach dem Feldherrn und Politiker Gaius Julius Caesar. Vorher hieß
+            er *Quīntīlis*, „der Fünfte“. Im Jahr 44 v. Chr. bekam er Caesars Namen. Später bekam auch Kaiser Augustus
+            einen Monat.
+          - **Zahlen:** Der September heißt nach *septem*, sieben.
+      - type: figure
+        image: images/monatsband.svg
+        alt: Das Monatsband. Zwölf Kästchen für die Monate Januar bis Dezember, mit ihrem Platz im Jahr heute. März ist grün markiert und trägt den Zusatz „früher 1.“, September ist grün markiert und trägt den Zusatz „früher 7.“.
+        caption: "Das Monatsband: Vergleiche bei März und September die schwarze Zahl mit der grünen."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Das Rätsel ist gelöst: Nach römischer Überlieferung begann das Jahr früher im März. Dann war der September
+          der 7. Monat – und der Quīntīlis der 5. Seit 153 v. Chr. traten die Konsuln, die höchsten Beamten Roms,
+          am 1. Januar ihr Amt an. Seitdem gilt der Januar als Anfang des Jahres. Die alten Namen blieben.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nicht jeder Monat passt in die drei Arten. Der Februar heißt nach einem Reinigungsfest, den *Februa*.
+              Beim April weiß man nicht sicher, woher der Name kommt. Bei Mai und Juni waren sich schon die Römer
+              nicht einig – vielleicht nach der Göttin Maia und nach Juno.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: |
+          So sprichst du die Wörter: c wie k, v wie w, qu wie kw. Ein i am Wortanfang vor einem Vokal oder zwischen zwei
+          Vokalen sprichst du wie j (*Iānus* = „Jaanus“, *Maia* = „Maija“). Ein Strich über einem Vokal heißt
+          Längenstrich: Sprich den Vokal lang.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: Iānus
+            source: Janus, der Gott der Türen und Anfänge
+            note: Er hat zwei Gesichter, eins schaut zurück, eins nach vorn.
+          - target: Augustus
+            source: Augustus, der erste römische Kaiser
+          - target: octō
+            source: acht
+          - target: novem
+            source: neun
+          - target: decem
+            source: zehn
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: monat-herkunft-zuordnen
+        text: Welche Art von Herkunft hat der Name? Ordne jedem Monat die passende Art zu.
+        pairs:
+          - left: Januar
+            right: nach einem Gott
+          - left: August
+            right: nach einem Herrscher
+          - left: November
+            right: nach einem Zahlwort
+          - left: April
+            right: Herkunft unsicher
+        explanation: "Januar kommt von Janus, August von Kaiser Augustus, November von novem. Beim April weiß man es nicht sicher."
+      - type: language-task
+        id: monat-wort-schreiben
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok, case: ok }
+        task: "Welches lateinische Wort steckt im Monatsnamen? Schreibe es auf. Längenstriche musst du nicht schreiben."
+        items:
+          - cue: Januar (ein Gott)
+            target: (Iānus|Jānus)
+            mistakes:
+              - answer: Iānuārius
+                message: So heißt der Monat auf Latein. Gesucht ist der Gott, nach dem er heißt.
+          - cue: Oktober (ein Zahlwort)
+            target: octō
+            mistakes:
+              - answer: acht
+                message: Das ist das deutsche Wort. Gesucht ist das lateinische Zahlwort.
+              - answer: Octōber
+                message: So heißt der Monat auf Latein. Welches kürzere Wort steckt darin?
+          - cue: Dezember (ein Zahlwort)
+            target: decem
+            mistakes:
+              - answer: zehn
+                message: Das ist das deutsche Wort. Gesucht ist das lateinische Zahlwort.
+              - answer: December
+                message: So heißt der Monat auf Latein. Welches kürzere Wort steckt darin?
+        explanation: Im Januar steckt der Gott Iānus, im Oktober octō (acht), im Dezember decem (zehn).
+      - type: true-false
+        id: monat-oktober-platz
+        text: "Im alten römischen Jahr, das im März begann, war der Oktober der 10. Monat."
+        answer: false
+        hint: Zähle ab März = 1. Oder denk daran, welche Zahl in octō steckt.
+        explanation: "März 1, April 2, Mai 3, Juni 4, Juli 5, August 6, September 7, Oktober 8. Das passt zu octō, acht. Der 10. Monat war der Dezember."
+      - type: single-choice
+        id: monat-sextilis-heute
+        text: "Ein Monat hieß früher Sextīlis, „der Sechste“. Welcher Monat ist das heute?"
+        options:
+          - text: Juni
+            correct: false
+            info: Der Juni ist heute der 6. Monat. Sextīlis zählt aber im alten Jahr ab März.
+          - text: August
+            correct: true
+            info: Ab März gezählt ist der August der 6. Monat – direkt nach dem Quīntīlis, dem Juli.
+          - text: Juli
+            correct: false
+            info: Der Juli hieß früher Quīntīlis, der Fünfte. Ein Platz zu früh.
+          - text: September
+            correct: false
+            info: Der September war im alten Jahr der 7. Monat, wie sein Name sagt.
+        explanation: "Der Quīntīlis bekam Caesars Namen. Den Sextīlis benannten die Römer im Jahr 8 v. Chr. nach Kaiser Augustus."
+  - type: section
+    id: fundbuch
+    title: Das Fundbuch
+    blocks:
+      - type: text
+        text: |
+          Mia und Jonas schreiben jede Spur der Römer in ihr Fundbuch: links, was sie heute sehen, rechts das
+          lateinische Wort dahinter.
+      - type: figure
+        image: images/fundbuch-monatsnamen.svg
+        alt: "Eine Seite aus dem Fundbuch mit zwölf Funden: Januar – Iānuārius, Februar – Februārius, März – Mārtius, April – Aprīlis, Mai – Maius, Juni – Iūnius, Juli – Iūlius, August – Augustus, September – September, Oktober – Octōber, November – November, Dezember – December."
+        caption: Zwölf neue Funde. Bei welchen Monaten erkennst du jetzt den Gott, den Herrscher oder die Zahl?
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Jonas fragt schon weiter: „Und die Wochentage? Kommen die auch von den Römern?“

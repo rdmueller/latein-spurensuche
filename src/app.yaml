@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+subject: latein
+title: "Spurensuche: Latein lebt"
+intro: >-
+  Geh mit Mia und Jonas auf Schatzsuche durch Trier und deinen Alltag. Überall stecken Spuren der Römer: in Bauten,
+  in Namen, im Kalender. Jeden Fund führst du auf sein lateinisches Wort zurück und trägst ihn ins Fundbuch ein.
+languages: [de]
+chapters: [antike-um-uns]

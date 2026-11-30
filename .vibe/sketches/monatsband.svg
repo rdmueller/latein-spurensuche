@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="sans-serif">
+  <title>Skizze Monatsband: altes Jahr ab März oben, heutiges Jahr ab Januar unten</title>
+  <text x="10" y="36" font-size="26" font-weight="bold">Früher: Das Jahr beginnt im März</text>
+  <g font-size="24"><rect x="10" y="50" width="70" height="50" fill="#e9dcc0"/><text x="22" y="84">Mär</text>
+  <rect x="85" y="50" width="70" height="50" fill="#e9dcc0"/><text x="97" y="84">Apr</text>
+  <text x="170" y="84">… </text>
+  <rect x="240" y="50" width="90" height="50" fill="#c9e2c9"/><text x="248" y="84">Sep 7</text>
+  <rect x="335" y="50" width="90" height="50" fill="#c9e2c9"/><text x="343" y="84">Okt 8</text>
+  <rect x="430" y="50" width="90" height="50" fill="#c9e2c9"/><text x="438" y="84">Nov 9</text>
+  <rect x="525" y="50" width="105" height="50" fill="#c9e2c9"/><text x="533" y="84">Dez 10</text></g>
+  <text x="10" y="186" font-size="26" font-weight="bold">Heute: Das Jahr beginnt im Januar</text>
+  <text x="10" y="236" font-size="24">Jan 1 · Feb 2 · Mär 3 … Sep 9 · Okt 10 …</text>
+  <text x="10" y="300" font-size="24">Legende: grün = Monat mit Zahlwort im Namen</text>
+</svg>
