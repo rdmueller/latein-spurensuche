@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -131,6 +131,20 @@ Seite“ ein und bleibt unter 350 Wörtern.
   Kaiserthermen `File:Trier_Kaiserthermen_BW_1.JPG` (Berthold Werner, gemeinfrei), Amphitheater
   `File:Trier_Roman_amphitheatre_in_October_2011.JPG` (Nick-D, CC BY-SA 3.0). Alles andere zeichne ich als SVG.
 - Ungeprüft: Volvo-Firmenseite, UNESCO-Seite (beide nicht erreichbar).
+
+### Prüfungen und was ich behoben habe
+
+- Musterseite: Lernenden-Check (Kl. 6) und fachliche Prüfung → Zuordnung nach Art der Herkunft, Einstieg über Mars,
+  Ausnahmen Februar/April/Mai/Juni im Merke, *februa*/*Februa*, 153 v. Chr. als Amtsantritt der Konsuln, Aussprache,
+  Bildnachweis der Figurenvorlage.
+- Ganze App, Lernenden-Check: Kinder mit Alter und „links/rechts“ in jeder Szene (Startseite springt an der
+  Wiederholung vorbei), Übergänge Laden → Schule → Brief → Jahre, Kaiserthermen- und Lego-Aufgabe verrieten sich im
+  Material (umgebaut), Merke Wochentage widersprach dem Fundbuch (Montag/Sonntag als übersetzte Funde), a. u. c.
+  eingeführt, Schlussbild und Alt-Text passen.
+- Ganze App, fachliche Prüfung: Amphitheater kein belegtes „Vorbild“ des Kolosseums, Livius-Titel vorsichtig,
+  gregorianischer Kalender in Trier 1583 / evangelisch 1700, Schalttag-Rückmeldung, ASICS mit Makrons, Lücke
+  „Volvo = [volvō]“ ersetzt (audīre), Volvo-Beleg als Lexikon, niger/nigra/nigrum, Kaiserzeit bei der Woche.
+- Ansicht bei 360 px: Legende der Schatzkarte lief unter das Lizenz-Badge → Bild höher.
 
 ### Umfang
 
@@ -342,11 +356,11 @@ geprüft; eine richtige, nicht gelistete Schreibweise zählt als falsch (die Sei
 - [x] Seite wochentage: Tabellen Latein→Französisch und Deutsch, Fundbuch-Seite, 4+ Übungen; zeigt romanische vs. germanische Herkunft
 - [x] Seite jahre-zaehlen: Zeitleiste aus src/data/ereignisse.yaml, generated-Umrechnung a. u. c., Fundbuch-Bilanz, 4+ Übungen; zeigt Caesars Reform, 1582 und die nachantike Zählung n. Chr.
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit

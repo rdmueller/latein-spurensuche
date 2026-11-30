@@ -9,8 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Camille schreibt, Trier sei über 2000 Jahre alt. Jonas rechnet: Gegründet um 17 v. Chr., heute 2026 – das
-          passt. Aber die Römer kannten unser „v. Chr.“ und „n. Chr.“ noch gar nicht. Am Ende dieser Seite kannst du
+          Jonas antwortet Camille: „Trier ist über 2000 Jahre alt. Es wurde um 17 v. Chr. gegründet.“ Aber die Römer kannten unser „v. Chr.“ und „n. Chr.“ noch gar nicht. Am Ende dieser Seite kannst du
           erklären, wie die Römer Jahre angaben, woher unser Kalender kommt, und ein Jahr umrechnen.
       - type: single-choice
         id: jahr-einstieg-konsuln
@@ -32,16 +31,17 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Römer sagten meist: „im Jahr, als X und Y Konsuln waren“. Gelehrte rechneten auch *ab urbe conditā*,
-          „seit Gründung der Stadt“ Rom. Nach der Überlieferung wurde Rom 753 v. Chr. gegründet. Der Geschichtsschreiber
-          Livius nannte sein großes Werk über Rom *Ab urbe conditā*. Im Alltag benutzte man diese Zählung aber kaum.
+          Die Römer sagten meist: „im Jahr, als X und Y Konsuln waren“. Gelehrte rechneten auch *ab urbe conditā*
+          (abgekürzt a. u. c.), „seit Gründung der Stadt“ Rom. Nach der Überlieferung wurde Rom 753 v. Chr. gegründet. Das große Werk des
+          Geschichtsschreibers Livius über Rom heißt *Ab urbe conditā*. Im Alltag benutzte man diese Zählung aber kaum.
           Unsere Zählung nach Christi Geburt kam erst viel später.
 
           Auch unser Kalender stammt von den Römern. Schon das Wort kommt von *kalendae*: So hieß bei den Römern der
           erste Tag jedes Monats. Caesar gab dem Jahr 365 Tage und alle vier Jahre einen Schalttag. Nach ihm heißt
           dieser Kalender der julianische. Sein Jahr war aber ein paar Minuten zu lang. Nach vielen Jahrhunderten lag der
-          Kalender mehrere Tage neben den Jahreszeiten. Papst Gregor XIII. ließ darum 1582 zehn Tage ausfallen. Seitdem
-          gilt der gregorianische Kalender – auch bei uns.
+          Kalender mehrere Tage neben den Jahreszeiten. Papst Gregor XIII. ließ darum 1582 zehn Tage ausfallen und
+          strich auf lange Sicht ein paar Schalttage. In Trier galt dieser gregorianische Kalender ab 1583, in den
+          evangelischen Gebieten Deutschlands erst ab 1700. Heute gilt er fast überall.
       - type: timeline
         data: ereignisse
       - type: example
@@ -106,7 +106,7 @@ blocks:
             info: Ein paar Minuten zu viel in jedem Jahr werden in vielen Jahrhunderten zu ganzen Tagen.
           - text: Im Jahr 1582 hatte man das Schaltjahr vergessen.
             correct: false
-            info: Am Schalttag lag es nicht. Der Fehler steckte in Caesars Jahreslänge selbst.
+            info: Vergessen hatte man nichts. Caesars Regel hatte aber auf lange Sicht zu viele Schalttage.
         explanation: "Darum folgte 1582 auf Donnerstag, den 4. Oktober, gleich Freitag, der 15. Oktober."
       - type: generated
         id: jahr-auc-umrechnen
@@ -132,8 +132,8 @@ blocks:
     blocks:
       - type: figure
         image: images/szene-ende.svg
-        alt: Mia und Jonas halten zusammen ein dickes Notizbuch hoch.
-        caption: Mia und Jonas (erfunden) mit ihrem vollen Fundbuch.
+        alt: Mia und Jonas stehen links und rechts neben ihrem dicken Fundbuch.
+        caption: Mia (links) und Jonas (rechts), erfunden, mit ihrem vollen Fundbuch.
         source: "Eigene Zeichnung, verändert nach der Figurenvorlage story-characters.svg aus dem Paket @lernapps/tooling (Figuren der Französisch-App von lernapps.net, CC BY 4.0)"
         licence: CC-BY-4.0
       - type: figure

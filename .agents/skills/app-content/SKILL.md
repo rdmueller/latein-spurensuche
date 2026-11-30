@@ -43,8 +43,8 @@ römische Zahlen (latein-familie-in-rom).
 | Seite | Einstieg | Übungen (leicht → schwer) | Funde |
 |---|---|---|---|
 | `das-brauchst-du` | – | `wdh-kolosseum` (single-choice) | – |
-| `bauten-in-trier` | `bau-einstieg-zweck` | `bau-zweck-zuordnen` (matching), `bau-vorbild-rom` (single-choice mit Amphitheater-Zeichnung), `bau-wort-schreiben` (write), `bau-thermen-fertig` (true-false mit Foto) | 4 |
-| `namen-im-alltag` | `name-einstieg-audi` | `name-bedeutung-zuordnen` (matching), `name-wort-schreiben` (gap), `name-asics-bedeutung` (single-choice), `name-lego-latein` (true-false mit Beleg-Text) | 4 |
+| `bauten-in-trier` | `bau-einstieg-zweck` | `bau-zweck-zuordnen` (matching), `bau-vorbild-rom` (single-choice mit Amphitheater-Zeichnung), `bau-wort-schreiben` (write), `bau-thermen-name` (single-choice mit Foto) | 4 |
+| `namen-im-alltag` | `name-einstieg-audi` | `name-bedeutung-zuordnen` (matching), `name-wort-schreiben` (gap: nix, audīre), `name-asics-bedeutung` (single-choice), `name-lego-latein` (true-false mit Beleg-Text) | 4 |
 | `monatsnamen` | `monat-einstieg-vermutung` | `monat-herkunft-zuordnen` (matching nach Art), `monat-wort-schreiben` (write), `monat-oktober-platz` (true-false), `monat-sextilis-heute` (single-choice) | 12 |
 | `wochentage` | `tag-einstieg-lundi` | `tag-lateinisch-schreiben` (gap), `tag-franzoesisch-zuordnen` (matching), `tag-samstag-saturn` (true-false), `tag-saturday` (single-choice) | 4 |
 | `jahre-zaehlen` | `jahr-einstieg-konsuln` | `jahr-begriffe-zuordnen` (matching), `jahr-alltag-auc` (true-false), `jahr-1582-warum` (single-choice), `jahr-auc-umrechnen` (generated aus `src/data/jahre.yaml`) | 3 |
@@ -181,3 +181,13 @@ Alle Quellen geöffnet am 30.11.2026, Details und Adressen in `.vibe/recherche-k
 - Erst mit bekannten Dingen einsteigen (Mars aus der Götter-Wiederholung), Neues (Janus) in den Wörtern geben.
   (Lernenden-Check Musterseite)
 - Keine Frage in eine Bildunterschrift, die kein Feld prüft. (Lernenden-Check Musterseite)
+- Material oder Bildunterschrift einer Übung darf die Aussage nicht wörtlich enthalten, nach der gefragt wird
+  (Kaiserthermen „nie fertig“, Lego „Zufall“). (Lernenden-Check ganze App)
+- Eine Lücke, deren Antwort schon in der Aufgabe steht („Volvo = [volvō]“), prüft nichts. (fachliche Prüfung)
+- Kein „Vorbild“ behaupten ohne Beleg (Amphitheater Trier ↔ Kolosseum: nur „ebenfalls ein Amphitheater“).
+  (fachliche Prüfung)
+- Gregorianischer Kalender: in Trier ab 1583, in evangelischen Gebieten ab 1700 – nie „seit 1582 auch bei uns“.
+  (fachliche Prüfung)
+- Die Szene sagt in der Bildunterschrift, wer links und wer rechts steht; jede Seite muss ohne die Wiederholungsseite
+  verständlich sein, denn „Loslegen“ auf der Startseite springt zur ersten Inhaltsseite. (Lernenden-Check ganze App)
+- Jede Seite endet am Ort, an dem die nächste beginnt (Laden → Schule → Brief). (Lernenden-Check ganze App)

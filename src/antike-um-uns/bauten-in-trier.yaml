@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Bauten in Trier
-description: "Römische Bauten in Trier erkennen und auf ihr Vorbild und ihr lateinisches Wort zurückführen: Porta Nigra, Kaiserthermen, Amphitheater."
+description: "Römische Bauten in Trier erkennen und auf ihr lateinisches Wort zurückführen: Porta Nigra, Kaiserthermen, Amphitheater."
 competencies: [antike-im-alltag]
 blocks:
   - type: section
@@ -9,14 +9,15 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Schatzsuche beginnt mitten in Trier. Mia und Jonas stehen vor diesem riesigen dunklen Bau. Heute fahren
+          Die Schatzsuche beginnt mitten in Trier. Mia (11) und Jonas (12), zwei erfundene Kinder, die hier wohnen und
+          Latein lernen, stehen vor diesem riesigen dunklen Bau. Heute fahren
           Busse daran vorbei. Am Ende der Seite kannst du drei römische Bauten in Trier erkennen und sagen, welches
           lateinische Wort in ihrem Namen steckt.
       - type: figure
         image: images/porta-nigra.jpg
-        alt: Ein großes, dunkles Steingebäude mit vielen Bogenfenstern in drei Stockwerken und zwei Durchgängen im Erdgeschoss.
+        alt: Ein großes, dunkles Steingebäude mit vielen Bogenfenstern in drei bis vier Stockwerken und zwei Durchgängen im Erdgeschoss.
         caption: Ein Bau aus der Römerzeit in Trier. Schau auf das Erdgeschoss.
-        source: "Berthold Werner, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Trier_Porta_Nigra_BW_3.JPG"
+        source: "Berthold Werner, Wikimedia Commons (verkleinert): https://commons.wikimedia.org/wiki/File:Trier_Porta_Nigra_BW_3.JPG"
         licence: gemeinfrei
       - type: single-choice
         id: bau-einstieg-zweck
@@ -40,7 +41,9 @@ blocks:
         text: |
           Trier ist eine Römerstadt. Um 17 v. Chr. entstand sie und hieß *Augusta Trēverōrum*: die Stadt des Augustus
           bei den Treverern. Augustus war der erste römische Kaiser, die Treverer waren ein Volk, das hier lebte.
-          Später wohnten in Trier sogar römische Kaiser. Auf der Schatzkarte siehst du, wo die römischen Bauten liegen.
+          Später wohnten in Trier sogar römische Kaiser. Auf der Schatzkarte siehst du, wo die römischen Bauten liegen:
+          das Tor, die Kaiserthermen und das Amphitheater. Was die beiden letzten Namen bedeuten, findest du in den
+          Übungen mit den Wörtern unten heraus.
       - type: figure
         image: images/schatzkarte-trier.svg
         alt: Schatzkarte der Römerstadt Trier. Links fließt die Mosel, eine Brücke führt hinüber. Punkt 1 Porta Nigra liegt im Norden, Punkt 2 Kaiserthermen im Südosten, Punkt 3 Amphitheater ganz im Osten.
@@ -79,8 +82,10 @@ blocks:
             note: Ein Theater mit Sitzreihen rundherum. Das Wort kommt aus dem Griechischen.
           - target: porta
             source: das Tor
-          - target: nigra
+          - target: niger
             source: schwarz
+            forms: [nigra, nigrum]
+            note: In Porta Nigra steht die weibliche Form nigra, passend zu porta.
   - type: section
     id: uebung
     title: Übungen
@@ -92,15 +97,15 @@ blocks:
           - left: Porta Nigra
             right: Tor in der Stadtmauer
           - left: Kaiserthermen
-            right: großes Bad
+            right: als großes Bad geplant
           - left: Amphitheater
             right: Gladiatorenkämpfe ansehen
         distractors:
           - Wagenrennen fahren
-        explanation: "Die Namen verraten den Zweck: porta ist das Tor, thermae sind warme Bäder, im amphitheātrum sah man Kämpfe. Wagenrennen fuhr man im Circus."
+        explanation: "Die Namen verraten den Zweck: porta ist das Tor, thermae sind warme Bäder, im amphitheātrum sah man Kämpfe. Wagenrennen fuhr man im Circus. Ob die Kaiserthermen je ein Bad wurden, zeigt die letzte Übung."
       - type: single-choice
         id: bau-vorbild-rom
-        text: Das Amphitheater in Trier hatte ein berühmtes Vorbild in Rom. Welches?
+        text: Auch in Trier gibt es ein Amphitheater. Welches berühmte Bauwerk in Rom ist ebenfalls ein Amphitheater?
         material:
           - type: figure
             image: images/amphitheater.svg
@@ -140,19 +145,27 @@ blocks:
               - answer: Amphitheater
                 message: Das ist das deutsche Wort. Auf Latein endet es auf -um.
         explanation: In den Kaiserthermen stecken die thermae, im Amphitheater das amphitheātrum.
-      - type: true-false
-        id: bau-thermen-fertig
-        text: Die Kaiserthermen wurden als Bad fertig gebaut und von den Römern zum Baden benutzt.
-        answer: false
-        hint: Lies den Text unter dem Foto der Kaiserthermen genau.
+      - type: single-choice
+        id: bau-thermen-name
+        text: Was kannst du aus dem Namen Kaiserthermen und dem Text unter dem Foto sicher schließen?
         material:
           - type: figure
             image: images/kaiserthermen.jpg
             alt: Hohe Mauerreste aus Ziegeln und Stein mit großen Bogenfenstern, davor eine Wiese.
-            caption: "Die Kaiserthermen in Trier. Die Römer begannen um 300 n. Chr., sie als riesiges Bad zu bauen. Fertig als Bad wurden sie nie: Später machte man eine Kaserne für Soldaten daraus."
-            source: "Berthold Werner, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Trier_Kaiserthermen_BW_1.JPG"
+            caption: "Die Kaiserthermen in Trier. Die Römer begannen um 300 n. Chr. mit dem Bau. Später machte man eine Kaserne für Soldaten daraus."
+            source: "Berthold Werner, Wikimedia Commons (verkleinert): https://commons.wikimedia.org/wiki/File:Trier_Kaiserthermen_BW_1.JPG"
             licence: gemeinfrei
-        explanation: "Die Kaiserthermen sollten ein Bad werden, wurden aber nie als Bad fertig. Ein Name zeigt, was geplant war – nicht immer, was daraus wurde."
+        options:
+          - text: Der Bau war als großes Bad geplant.
+            correct: true
+            info: "Thermae heißt warme Bäder. Der Name zeigt, was die Römer bauen wollten."
+          - text: Der Bau war ein Tempel für Jupiter.
+            correct: false
+            info: Im Namen steckt kein Tempel, sondern thermae, warme Bäder.
+          - text: Hier haben die Soldaten jeden Tag gebadet.
+            correct: false
+            info: Die Soldaten kamen erst, als aus dem Bau eine Kaserne wurde. Davon sagt der Name nichts.
+        explanation: "Die Kaiserthermen wurden als Bad nie fertig. Ein Name zeigt, was geplant war – nicht immer, was daraus wurde."
   - type: section
     id: fundbuch
     title: Das Fundbuch
@@ -169,4 +182,4 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text: |
-          Auf dem Heimweg kaufen Mia und Jonas noch ein. Jonas staunt: „Da stehen ja auch lateinische Namen im Regal!“
+          Auf dem Heimweg wollen Mia und Jonas noch einkaufen. Schon vor dem Laden entdeckt Mia die nächste Spur.

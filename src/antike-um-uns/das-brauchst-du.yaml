@@ -10,12 +10,12 @@ blocks:
       - type: figure
         image: images/szene-fundbuch.svg
         alt: Mia und Jonas stehen an einem Tisch. Darauf liegt ein aufgeschlagenes, leeres Notizbuch.
-        caption: Mia und Jonas sind erfunden. Ihr Fundbuch ist noch leer.
+        caption: Links Mia, rechts Jonas – beide sind erfunden. Ihr Fundbuch ist noch leer.
         source: "Eigene Zeichnung, verändert nach der Figurenvorlage story-characters.svg aus dem Paket @lernapps/tooling (Figuren der Französisch-App von lernapps.net, CC BY 4.0)"
         licence: CC-BY-4.0
       - type: text
         text: |
-          Mia und Jonas wohnen in Trier und lernen Latein. Sie wollen herausfinden, wo die Römer bis heute Spuren
+          Mia ist 11, Jonas 12 Jahre alt. Beide wohnen in Trier und lernen seit diesem Jahr Latein. Sie wollen herausfinden, wo die Römer bis heute Spuren
           hinterlassen haben. Jeden Fund schreiben sie in ein Fundbuch. Für die Suche brauchst du zwei Dinge, die du
           schon kennst. Prüfe kurz im Kopf, ob du sie noch weißt.
   - type: section
@@ -59,4 +59,7 @@ blocks:
           - text: Reden der Politiker
             correct: false
             info: Reden hielt man auf dem Forum, dem Platz für Handel und Politik.
-        explanation: Das Kolosseum ist das bekannteste Amphitheater. Solche Bauten gab es im ganzen Römischen Reich – auch in Trier.
+        explanation: Das Kolosseum ist das bekannteste Amphitheater. Solche Bauten gab es im ganzen Römischen Reich.
+      - type: text
+        text: |
+          Weißt du alles noch? Dann kann es losgehen: Die Schatzsuche beginnt mitten in Trier.

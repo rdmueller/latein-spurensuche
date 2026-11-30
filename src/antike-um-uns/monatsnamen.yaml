@@ -10,7 +10,7 @@ blocks:
       - type: figure
         image: images/szene-kalender.svg
         alt: Mia und Jonas stehen im Klassenzimmer vor einem Wandkalender. Oben auf dem Kalender steht „September“.
-        caption: Mia und Jonas sind erfunden. Sie gehen in Trier zur Schule und lernen seit diesem Jahr Latein.
+        caption: Mia (links) und Jonas (rechts) sind erfunden.
         source: "Eigene Zeichnung, verändert nach der Figurenvorlage story-characters.svg aus dem Paket @lernapps/tooling (Figuren der Französisch-App von lernapps.net, CC BY 4.0)"
         licence: CC-BY-4.0
       - type: text
@@ -42,7 +42,8 @@ blocks:
 
           - **Götter:** Der März heißt auf Latein *Mārtius*, nach Mars, dem Gott des Krieges.
           - **Herrscher:** Der Juli heißt *Iūlius*, nach dem Feldherrn und Politiker Gaius Julius Caesar. Vorher hieß
-            er *Quīntīlis*, „der Fünfte“. Im Jahr 44 v. Chr. bekam er Caesars Namen.
+            er *Quīntīlis*, „der Fünfte“. Im Jahr 44 v. Chr. bekam er Caesars Namen. Später bekam auch Kaiser Augustus
+            einen Monat.
           - **Zahlen:** Der September heißt nach *septem*, sieben.
       - type: figure
         image: images/monatsband.svg

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" font-family="sans-serif" fill="#2b2118" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 660" font-family="sans-serif" fill="#2b2118" role="img">
   <title>Schatzkarte der Römerstadt Trier, schematisch: die Mosel im Westen mit der Römerbrücke, Fundort 1 im Norden, Fundort 2 im Südosten, Fundort 3 ganz im Osten</title>
-  <rect width="640" height="600" fill="#f4efe2"/>
+  <rect width="640" height="660" fill="#f4efe2"/>
   <!-- Mosel -->
   <path d="M150 0 C 90 140 70 300 110 470" stroke="#6aa6d8" stroke-width="44" fill="none"/>
   <text x="18" y="250" font-size="24" fill="#2a5f8f" font-weight="bold">Mosel</text>
@@ -17,9 +17,10 @@
   </g>
   <!-- legend -->
   <g font-size="24">
-    <circle cx="28" cy="482" r="12" fill="#b33"/><text x="50" y="490">1 Porta Nigra · 2 Kaiserthermen</text>
-    <text x="50" y="520">3 Amphitheater</text>
-    <rect x="16" y="532" width="24" height="18" fill="#efe3c6" stroke="#b99b63" stroke-width="2" stroke-dasharray="5 4"/>
-    <text x="50" y="549">römische Stadt (nicht maßstabsgetreu)</text>
+    <circle cx="28" cy="482" r="12" fill="#b33"/><text x="50" y="490">1 Porta Nigra</text>
+    <text x="50" y="520">2 Kaiserthermen · 3 Amphitheater</text>
+    <rect x="16" y="537" width="24" height="18" fill="#efe3c6" stroke="#b99b63" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="50" y="554">römische Stadt</text>
+    <text x="50" y="584">Karte nicht maßstabsgetreu</text>
   </g>
 </svg>

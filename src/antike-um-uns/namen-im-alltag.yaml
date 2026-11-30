@@ -10,12 +10,12 @@ blocks:
       - type: figure
         image: images/szene-laden.svg
         alt: Mia und Jonas stehen in einem Laden vor einem Regal mit Dosen, Tuben und Kartons ohne Aufschrift.
-        caption: Mia und Jonas sind erfunden. Sie kaufen nach der Stadttour noch ein.
+        caption: Mia (links) und Jonas (rechts) sind erfunden. Nach der Stadttour kaufen sie im Laden ein.
         source: "Eigene Zeichnung, verändert nach der Figurenvorlage story-characters.svg aus dem Paket @lernapps/tooling (Figuren der Französisch-App von lernapps.net, CC BY 4.0)"
         licence: CC-BY-4.0
       - type: text
         text: |
-          Vor dem Laden parkt ein Auto der Marke Audi. Mia überlegt: „Im Unterricht hatten wir *audīre*, das heißt
+          Vor dem Laden parkte ein Auto der Marke Audi. Mia überlegt: „Im Unterricht hatten wir *audīre*, das heißt
           hören. Ob Audi damit zu tun hat?“ Am Ende dieser Seite kannst du bei Namen aus dem Alltag das lateinische
           Wort finden – und prüfen, ob ein Name wirklich lateinisch ist.
       - type: single-choice
@@ -96,9 +96,9 @@ blocks:
           - left: Volvo
             right: ich rolle
         distractors:
-          - ich sammle
+          - ich fahre
           - die Goldene
-        explanation: "Nivea kommt von niveus, schneeweiß, darin steckt nix, der Schnee. Volvo ist volvō, ich rolle. So steht es in der Geschichte der beiden Firmen."
+        explanation: "Nivea kommt von niveus, schneeweiß, darin steckt nix, der Schnee – so erklärt es die Firma selbst. Volvo ist das lateinische volvō, ich rolle, so steht es in Lexika."
       - type: language-task
         id: name-wort-schreiben
         languages: { source: de, target: la }
@@ -112,20 +112,22 @@ blocks:
               - answer: Schnee
                 message: Das ist das deutsche Wort. Gesucht ist das lateinische Wort für Schnee.
               - answer: nivea
-                message: Das ist der Name selbst, er heißt „die Schneeweiße“. Gesucht ist das kürzere Wort für Schnee.
-          - source: Volvo heißt „ich rolle“.
-            target: "Volvo = [volvō]"
+                message: Nivea steckt zwar im Namen, es heißt „die Schneeweiße“. Gesucht ist das kürzere Wort für Schnee darin.
+          - source: Audi heißt „Höre!“. Die Grundform des Verbs heißt
+            target: "[audīre]"
             mistakes:
-              - answer: rolle
-                message: Das ist das deutsche Wort. Gesucht ist das lateinische Wort.
-        explanation: In Nivea steckt nix (Genitiv nivis), der Schnee. Volvo ist das lateinische volvō, ich rolle.
+              - answer: audī
+                message: Das ist die Befehlsform, „Höre!“. Gesucht ist die Grundform, die auf -re endet.
+              - answer: hören
+                message: Das ist das deutsche Wort. Gesucht ist das lateinische Verb.
+        explanation: In Nivea steckt nix (Genitiv nivis), der Schnee. Audi ist die Befehlsform von audīre, hören.
       - type: single-choice
         id: name-asics-bedeutung
-        text: "Der Name ASICS besteht aus den Anfangsbuchstaben eines lateinischen Satzes: Anima Sana In Corpore Sano. Was bedeutet der Satz?"
+        text: "Der Name ASICS besteht aus den Anfangsbuchstaben eines lateinischen Satzes: Anima Sāna In Corpore Sānō. Was bedeutet der Satz?"
         options:
           - text: Ein schneller Läufer mit guten Schuhen
             correct: false
-            info: Von Laufen und Schuhen steht nichts im Satz. Schau in die Wörterliste.
+            info: Von Laufen und Schuhen steht nichts im Satz. Schau in die Wörter für die Übungen.
           - text: Ein Tier mit gesunden Beinen
             correct: false
             info: Anima klingt wie das deutsche Wort Animal, heißt aber Seele oder Geist.
@@ -135,12 +137,12 @@ blocks:
         explanation: Das schreibt die Firma ASICS selbst über ihren Namen. Der Satz passt zu einer Firma für Sportartikel.
       - type: true-false
         id: name-lego-latein
-        text: Lego ist ein Name mit lateinischer Herkunft.
+        text: "Lego klingt wie das lateinische legō, „ich sammle“. Lego ist also ein lateinischer Fund fürs Fundbuch."
         material:
           - type: text
-            text: "Die Firma Lego schreibt über ihren Namen: Er kommt aus dem Dänischen, von leg godt, „spiel gut“. Dass legō auf Latein „ich sammle“ heißt, ist ein Zufall."
+            text: "Die Firma Lego schreibt über ihren Namen: Er kommt aus dem Dänischen, von leg godt, „spiel gut“."
         answer: false
-        hint: Prüfe, was die Firma selbst über die Herkunft schreibt.
+        hint: Denk an den Merke-Kasten. Was zeigt der Beleg der Firma?
         explanation: "Lego klingt lateinisch, kommt aber aus dem Dänischen. Erst der Beleg zeigt, woher ein Name wirklich kommt."
   - type: section
     id: fundbuch
@@ -157,4 +159,4 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text: |
-          Zu Hause fragt Mia: „Steckt Latein eigentlich auch in unserem Kalender?“
+          Am nächsten Morgen in der Schule entdeckt Mia die nächste Spur – am Kalender im Klassenzimmer.

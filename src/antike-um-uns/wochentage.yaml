@@ -10,12 +10,13 @@ blocks:
       - type: figure
         image: images/szene-brief.svg
         alt: Mia und Jonas an einem Tisch mit einem Brief und einem Briefumschlag.
-        caption: Mia und Jonas sind erfunden – ebenso Camille, ihre Austauschschülerin aus Frankreich.
+        caption: Mia (links) und Jonas (rechts) sind erfunden – ebenso Camille, 12 Jahre, aus Frankreich.
         source: "Eigene Zeichnung, verändert nach der Figurenvorlage story-characters.svg aus dem Paket @lernapps/tooling (Figuren der Französisch-App von lernapps.net, CC BY 4.0)"
         licence: CC-BY-4.0
       - type: text
         text: |
-          Camille schreibt: „Ich komme am *lundi* zu euch!“ Jonas lernt kein Französisch, aber er hat eine Idee.
+          Bald kommt Camille aus Frankreich als Austauschschülerin in die Klasse von Mia und Jonas. Sie schreibt:
+          „Ich komme am *lundi* zu euch!“ Jonas lernt kein Französisch, aber er hat eine Idee.
           Am Ende dieser Seite kannst du erklären, woher die Namen der Wochentage kommen – auf Französisch und auf
           Deutsch.
       - type: single-choice
@@ -38,9 +39,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Römer benannten die sieben Tage der Woche nach Himmelskörpern. Die meisten tragen die Namen von Göttern:
+          In der Kaiserzeit benannten die Römer die sieben Tage der Woche nach Himmelskörpern. Die meisten tragen die Namen von Göttern:
           Mond, Mars, Merkur, Jupiter, Venus, Saturn und Sonne. Der Montag hieß *diēs Lūnae*, der Tag des Mondes. Daraus
-          wurde im Französischen *lundi*. Der Donnerstag hieß *diēs Iovis*, der Tag des Jupiter. Daraus wurde *jeudi*.
+          wurde im Französischen *lundi*. Der Donnerstag hieß *diēs Iovis*, der Tag des Jupiter (*Iovis* ist eine Form von *Iuppiter*). Daraus wurde *jeudi*.
 
           Das Deutsche kommt nicht aus dem Latein. Die Germanen übersetzten die römischen Namen oder setzten eigene
           Götter ein, die den römischen ähnlich waren. Statt Jupiter nahmen sie Donar, ihren Gott des Donners.
@@ -60,8 +61,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Französisch und Italienisch stammen vom Latein ab. Ihre Wochentage kommen direkt aus dem Latein. Bei
-              den deutschen Namen stecken oft germanische Götter dahinter – sie sind kein lateinischer Fund.
+              Französisch und Italienisch stammen vom Latein ab. Ihre Wochentage kommen direkt aus dem Latein. Von den
+              deutschen Namen sind nur Montag und Sonntag aus dem Latein übersetzt. Die anderen kamen auf anderen Wegen.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -76,6 +77,14 @@ blocks:
         entries:
           - target: diēs
             source: der Tag
+          - target: lūna
+            source: der Mond
+            gender: f
+            forms: [lūnae]
+          - target: sōl
+            source: die Sonne
+            gender: m
+            forms: [sōlis]
           - target: Mārs
             source: Mars, der Gott des Krieges
             forms: [Mārtis]
@@ -149,8 +158,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nur echte lateinische Funde kommen ins Fundbuch. Donnerstag und Freitag gehören nicht dazu, denn in ihnen
-          stecken germanische Götter.
+          Nur echte lateinische Funde kommen ins Fundbuch: die französischen Namen und die beiden übersetzten deutschen,
+          Montag und Sonntag. Dienstag bis Samstag gehören nicht dazu.
       - type: figure
         image: images/fundbuch-wochentage.svg
         alt: "Fundbuch, Seite 4, mit vier Funden: lundi – diēs Lūnae, jeudi – diēs Iovis, Montag – diēs Lūnae, Sonntag – diēs Sōlis."
@@ -159,5 +168,4 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text: |
-          Camille schreibt noch: „Trier ist über 2000 Jahre alt!“ Jonas fragt sich: Wie haben die Römer eigentlich
-          ihre Jahre gezählt?
+          Camille fragt am Ende ihres Briefs: „Wie alt ist eure Stadt eigentlich?“
